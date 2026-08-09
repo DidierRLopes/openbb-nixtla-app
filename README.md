@@ -1,11 +1,12 @@
 # Nixtla Forecasting Apps for OpenBB Workspace
 
-A standalone, multi-app backend for [OpenBB Workspace](https://pro.openbb.co) that
-pairs data from a local [OpenBB Platform API](https://github.com/OpenBB-finance/OpenBB)
-with time-series forecasting by [Nixtla TimeGPT](https://www.nixtla.io).
+A standalone, multi-app backend for [OpenBB Workspace](https://pro.openbb.co) that pairs data from a local [OpenBB Platform API](https://github.com/OpenBB-finance/OpenBB) with time-series forecasting by [Nixtla TimeGPT](https://www.nixtla.io).
 
-Each app lives in its own folder. A single root `main.py` discovers them all and
-serves them on one port — adding a new app never requires touching the root.
+<img width="3242" height="1782" alt="CleanShot 2026-08-08 at 22 47 27@2x" src="https://github.com/user-attachments/assets/6c2725b9-a12c-4cd8-a83b-7c0f9236be15" />
+
+<img width="3246" height="1116" alt="CleanShot 2026-08-08 at 22 44 48@2x" src="https://github.com/user-attachments/assets/fbcac437-31d0-4b10-b696-d7c202c86c1b" />
+
+Each app lives in its own folder. A single root `main.py` discovers them all and serves them on one port — adding a new app never requires touching the root.
 
 ## The apps
 
