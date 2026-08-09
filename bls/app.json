@@ -1,0 +1,114 @@
+{
+  "name": "BLS Forecasting",
+  "img": "http://127.0.0.1:5403/assets/bls-nixtla.png",
+  "description": "The Bureau of Labor Statistics (BLS) provides U.S. economic data on employment, unemployment, wages, and productivity. Key datasets include the Consumer Price Index (CPI) for inflation, Producer Price Index (PPI) for wholesale prices, and Employment Situation Report for job market trends. It tracks wages (CES, QCEW), job openings (JOLTS), productivity (BLS Productivity), and workplace injuries (SOII). Industry and regional data are also available.",
+  "authentication": "Get your BLS API KEY at https://www.bls.gov/developers/home.htm",
+  "allowCustomization": true,
+  "tabs": {
+    "Search": {
+      "id": "Search",
+      "name": "Search",
+      "layout": [
+        {
+          "i": "economy_survey_bls_search_bls_obb",
+          "x": 0,
+          "y": 0,
+          "w": 40,
+          "h": 8,
+          "state": {
+            "params": {
+              "category": "nfp",
+              "include_extras": true
+            },
+            "chartView": {
+              "enabled": false,
+              "chartType": "line"
+            },
+            "columnState": {
+              "default_": {
+                "columnPinning": {
+                  "leftColIds": [
+                    "symbol",
+                    "title"
+                  ],
+                  "rightColIds": []
+                }
+              }
+            },
+            "paramOrder": [
+              "query",
+              "category",
+              "include_extras",
+              "include_code_map",
+              "provider",
+              "symbol"
+            ]
+          },
+          "groups": [
+            "Group 1"
+          ]
+        },
+        {
+          "i": "economy_survey_bls_series_bls_obb",
+          "x": 0,
+          "y": 8,
+          "w": 40,
+          "h": 18,
+          "state": {
+            "params": {
+              "symbol": "CES0000000001",
+              "start_date": "2016-01-01"
+            },
+            "chartView": {
+              "enabled": false,
+              "chartType": "line"
+            },
+            "columnState": {
+              "default_": {
+                "columnPinning": {
+                  "leftColIds": [
+                    "date",
+                    "symbol",
+                    "title"
+                  ],
+                  "rightColIds": []
+                }
+              }
+            }
+          },
+          "groups": [
+            "Group 1",
+            "Group 2"
+          ]
+        },
+        {
+          "i": "bls_series_forecast",
+          "x": 0,
+          "y": 26,
+          "w": 40,
+          "h": 15,
+          "groups": [
+            "Group 1",
+            "Group 2"
+          ]
+        }
+      ]
+    }
+  },
+  "groups": [
+    {
+      "name": "Group 1",
+      "type": "param",
+      "paramName": "symbol",
+      "defaultValue": "CES0000000001"
+    },
+    {
+      "name": "Group 2",
+      "type": "param",
+      "paramName": "start_date",
+      "defaultValue": "2016-01-01"
+    }
+  ],
+  "img_dark": "http://127.0.0.1:5403/assets/bls-nixtla.png",
+  "img_light": "http://127.0.0.1:5403/assets/bls-nixtla.png"
+}

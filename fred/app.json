@@ -1,0 +1,112 @@
+{
+  "name": "FRED Forecasting",
+  "img": "http://127.0.0.1:5403/assets/fred-nixtla.png",
+  "description": "FRED (Federal Reserve Economic Data) offers U.S. and global economic data, including GDP, inflation (CPI, PCE), unemployment, and consumer spending. It tracks interest rates, money supply (M1, M2), stock indices, bond yields, exchange rates, housing prices (Case-Shiller), mortgage rates, and trade balances. Industry data covers manufacturing, energy, and real estate.",
+  "authentication": "Get your FRED API KEY at https://fred.stlouisfed.org/docs/api/api_key.html",
+  "allowCustomization": true,
+  "tabs": {
+    "Search": {
+      "id": "Search",
+      "name": "Search",
+      "layout": [
+        {
+          "i": "economy_fred_search_fred_obb",
+          "x": 0,
+          "y": 0,
+          "w": 40,
+          "h": 8,
+          "state": {
+            "params": {
+              "query": "pce",
+              "tag_names": "inflation;pce"
+            },
+            "chartView": {
+              "enabled": false,
+              "chartType": "line"
+            },
+            "columnState": {
+              "default_": {
+                "columnPinning": {
+                  "leftColIds": [
+                    "series_id",
+                    "title"
+                  ],
+                  "rightColIds": []
+                }
+              }
+            }
+          },
+          "groups": [
+            "Group 1"
+          ]
+        },
+        {
+          "i": "economy_fred_series_fred_obb",
+          "x": 0,
+          "y": 8,
+          "w": 40,
+          "h": 14,
+          "state": {
+            "params": {
+              "symbol": "RPI,PCE,PCENOW",
+              "transform": "pc1",
+              "start_date": "2010-01-01",
+              "frequency": "q"
+            },
+            "chartView": {
+              "enabled": false,
+              "chartType": "line"
+            }
+          },
+          "groups": [
+            "Group 1",
+            "Group 2",
+            "Group 3",
+            "Group 4"
+          ]
+        },
+        {
+          "i": "fred_series_forecast",
+          "x": 0,
+          "y": 22,
+          "w": 40,
+          "h": 15,
+          "groups": [
+            "Group 1",
+            "Group 2",
+            "Group 3",
+            "Group 4"
+          ]
+        }
+      ]
+    }
+  },
+  "groups": [
+    {
+      "name": "Group 1",
+      "type": "param",
+      "paramName": "symbol",
+      "defaultValue": "PCE,RPI,PCENOW"
+    },
+    {
+      "name": "Group 2",
+      "type": "param",
+      "paramName": "start_date",
+      "defaultValue": "2010-01-01"
+    },
+    {
+      "name": "Group 3",
+      "type": "param",
+      "paramName": "frequency",
+      "defaultValue": "q"
+    },
+    {
+      "name": "Group 4",
+      "type": "param",
+      "paramName": "transform",
+      "defaultValue": "pc1"
+    }
+  ],
+  "img_dark": "http://127.0.0.1:5403/assets/fred-nixtla.png",
+  "img_light": "http://127.0.0.1:5403/assets/fred-nixtla.png"
+}

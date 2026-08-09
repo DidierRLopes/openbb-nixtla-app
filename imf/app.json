@@ -1,0 +1,126 @@
+{
+  "name": "DOTS Forecasting",
+  "img": "http://127.0.0.1:5403/assets/imf-nixtla.png",
+  "img_dark": "http://127.0.0.1:5403/assets/imf-nixtla.png",
+  "img_light": "http://127.0.0.1:5403/assets/imf-nixtla.png",
+  "description": "Direction of Trade Statistics (DOTS) from the IMF: merchandise exports, imports, and trade balance disaggregated by trading partner.",
+  "allowCustomization": true,
+  "tabs": {
+    "direction-of-trade": {
+      "id": "direction-of-trade",
+      "name": "Direction of Trade",
+      "layout": [
+        {
+          "i": "economy_direction_of_trade_imf_obb",
+          "x": 0,
+          "y": 2,
+          "w": 40,
+          "h": 27,
+          "state": {
+            "params": {
+              "start_date": "2010-01-01",
+              "frequency": "quarter"
+            },
+            "chartModel": {
+              "modelType": "range",
+              "chartType": "line",
+              "chartOptions": {},
+              "suppressChartRanges": true
+            },
+            "chartView": {
+              "enabled": false,
+              "chartType": "line"
+            },
+            "columnState": {
+              "default": {
+                "columnPinning": {
+                  "leftColIds": [
+                    "date",
+                    "symbol"
+                  ],
+                  "rightColIds": []
+                },
+                "columnVisibility": {
+                  "hiddenColIds": [
+                    "symbol",
+                    "country_code",
+                    "counterpart_code",
+                    "unit_multiplier"
+                  ]
+                },
+                "columnOrder": {
+                  "orderedColIds": [
+                    "date",
+                    "symbol",
+                    "country",
+                    "counterpart",
+                    "title",
+                    "value",
+                    "scale",
+                    "unit",
+                    "country_code",
+                    "counterpart_code",
+                    "unit_multiplier"
+                  ]
+                }
+              }
+            }
+          },
+          "groups": [
+            "Group 1",
+            "Group 2",
+            "Group 3",
+            "Group 4",
+            "Group 5"
+          ]
+        },
+        {
+          "i": "direction_of_trade_forecast",
+          "x": 0,
+          "y": 29,
+          "w": 40,
+          "h": 15,
+          "groups": [
+            "Group 1",
+            "Group 2",
+            "Group 3",
+            "Group 4",
+            "Group 5"
+          ]
+        }
+      ]
+    }
+  },
+  "groups": [
+    {
+      "name": "Group 1",
+      "type": "param",
+      "paramName": "country",
+      "defaultValue": "united_states"
+    },
+    {
+      "name": "Group 2",
+      "type": "param",
+      "paramName": "counterpart",
+      "defaultValue": "world"
+    },
+    {
+      "name": "Group 3",
+      "type": "param",
+      "paramName": "direction",
+      "defaultValue": "balance"
+    },
+    {
+      "name": "Group 4",
+      "type": "param",
+      "paramName": "frequency",
+      "defaultValue": "month"
+    },
+    {
+      "name": "Group 5",
+      "type": "param",
+      "paramName": "start_date",
+      "defaultValue": "2010-01-01"
+    }
+  ]
+}

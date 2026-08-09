@@ -1,0 +1,504 @@
+{
+  "economy_survey_bls_search_bls_obb": {
+    "name": "BLS Search",
+    "description": "Search BLS surveys by category and keyword or phrase to identify BLS series IDs.",
+    "category": "Economy",
+    "type": "table",
+    "widgetId": "economy_survey_bls_search_bls_obb",
+    "mcp_tool": {
+      "mcp_server": "Open Data Platform",
+      "tool_id": "economy_survey_bls_search"
+    },
+    "params": [
+      {
+        "label": "Query",
+        "description": "The search word(s). Use semi-colon to separate multiple queries as an & operator.",
+        "optional": true,
+        "type": "text",
+        "value": "",
+        "show": true,
+        "paramName": "query"
+      },
+      {
+        "label": "Category",
+        "description": "The category of BLS survey to search within.\n        An empty search query will return all series within the category. Options are:\n        \n    cpi - Consumer Price Index\n        \n    pce - Personal Consumption Expenditure\n        \n    ppi - Producer Price Index\n        \n    ip - Industry Productivity\n        \n    jolts - Job Openings and Labor Turnover Survey\n        \n    nfp - Nonfarm Payrolls\n        \n    cps - Current Population Survey\n        \n    lfs - Labor Force Statistics\n        \n    wages - Wages\n        \n    ec - Employer Costs\n        \n    sla - State and Local Area Employment\n        \n    bed - Business Employment Dynamics\n        \n    tu - Time Use",
+        "optional": true,
+        "type": "text",
+        "value": null,
+        "show": true,
+        "options": [
+          {
+            "label": "cpi",
+            "value": "cpi"
+          },
+          {
+            "label": "pce",
+            "value": "pce"
+          },
+          {
+            "label": "ppi",
+            "value": "ppi"
+          },
+          {
+            "label": "ip",
+            "value": "ip"
+          },
+          {
+            "label": "jolts",
+            "value": "jolts"
+          },
+          {
+            "label": "nfp",
+            "value": "nfp"
+          },
+          {
+            "label": "cps",
+            "value": "cps"
+          },
+          {
+            "label": "lfs",
+            "value": "lfs"
+          },
+          {
+            "label": "wages",
+            "value": "wages"
+          },
+          {
+            "label": "ec",
+            "value": "ec"
+          },
+          {
+            "label": "sla",
+            "value": "sla"
+          },
+          {
+            "label": "bed",
+            "value": "bed"
+          },
+          {
+            "label": "tu",
+            "value": "tu"
+          }
+        ],
+        "paramName": "category"
+      },
+      {
+        "label": "Include Extras",
+        "description": "Include additional information in the search results. Extra fields returned are metadata and vary by survey. Fields are undefined strings that typically have names ending with '_code'.",
+        "optional": true,
+        "type": "boolean",
+        "value": false,
+        "show": true,
+        "paramName": "include_extras"
+      },
+      {
+        "label": "Include Code Map",
+        "description": "When True, includes the complete code map for ea\u00e7h survey in the category, returned separately as a nested JSON to the `extras['results_metadata']` property of the response. Example content is the NAICS industry map for PPI surveys. Each code is a value within the 'symbol' of the time series.",
+        "optional": true,
+        "type": "boolean",
+        "value": false,
+        "show": true,
+        "paramName": "include_code_map"
+      },
+      {
+        "paramName": "provider",
+        "value": "bls",
+        "show": false
+      },
+      {
+        "paramName": "symbol",
+        "label": "Symbol",
+        "type": "text",
+        "value": "CES0000000001",
+        "show": false
+      }
+    ],
+    "endpoint": "/api/v1/economy/survey/bls_search",
+    "runButton": false,
+    "gridData": {
+      "w": 40,
+      "h": 15
+    },
+    "data": {
+      "dataKey": "results",
+      "table": {
+        "showAll": true,
+        "columnsDefs": [
+          {
+            "field": "symbol",
+            "pinned": "left",
+            "formatterFn": "none",
+            "headerName": "Symbol",
+            "headerTooltip": "Symbol representing the entity requested in the data.",
+            "cellDataType": "text",
+            "renderFn": "cellOnClick",
+            "renderFnParams": {
+              "actionType": "groupBy",
+              "groupBy": {
+                "paramName": "symbol",
+                "valueField": "symbol"
+              }
+            }
+          },
+          {
+            "field": "title",
+            "formatterFn": null,
+            "headerName": "Title",
+            "headerTooltip": "The title of the series.",
+            "cellDataType": "text"
+          },
+          {
+            "field": "survey_name",
+            "formatterFn": null,
+            "headerName": "Survey Name",
+            "headerTooltip": "The name of the survey.",
+            "cellDataType": "text"
+          }
+        ],
+        "enableAdvanced": true
+      }
+    },
+    "source": [
+      "BLS"
+    ],
+    "subCategory": "Survey"
+  },
+  "economy_survey_bls_series_bls_obb": {
+    "name": "BLS Series",
+    "description": "Get time series data for one, or more, BLS series IDs.",
+    "category": "Economy",
+    "type": "table",
+    "widgetId": "economy_survey_bls_series_bls_obb",
+    "mcp_tool": {
+      "mcp_server": "Open Data Platform",
+      "tool_id": "economy_survey_bls_series"
+    },
+    "params": [
+      {
+        "label": "Symbol",
+        "description": "Symbol to get data for. Multiple comma separated items allowed.",
+        "optional": false,
+        "type": "text",
+        "value": null,
+        "show": true,
+        "multiSelect": true,
+        "paramName": "symbol",
+        "multiple": true,
+        "style": {
+          "popupWidth": 400
+        }
+      },
+      {
+        "label": "Start Date",
+        "description": "Start date of the data, in YYYY-MM-DD format.",
+        "optional": true,
+        "type": "date",
+        "value": null,
+        "show": true,
+        "paramName": "start_date"
+      },
+      {
+        "label": "End Date",
+        "description": "End date of the data, in YYYY-MM-DD format.",
+        "optional": true,
+        "type": "date",
+        "value": null,
+        "show": true,
+        "paramName": "end_date"
+      },
+      {
+        "label": "Calculations",
+        "description": "Include calculations in the response, if available. Default is True.",
+        "optional": true,
+        "type": "boolean",
+        "value": true,
+        "show": true,
+        "paramName": "calculations"
+      },
+      {
+        "label": "Annual Average",
+        "description": "Include annual averages in the response, if available. Default is False.",
+        "optional": true,
+        "type": "boolean",
+        "value": false,
+        "show": true,
+        "paramName": "annual_average"
+      },
+      {
+        "label": "Aspects",
+        "description": "Include all aspects associated with a data point for a given BLS series ID, if available. Returned with the series metadata, under `extras` of the response object. Default is False.",
+        "optional": true,
+        "type": "boolean",
+        "value": false,
+        "show": true,
+        "paramName": "aspects"
+      },
+      {
+        "paramName": "provider",
+        "value": "bls",
+        "show": false
+      }
+    ],
+    "endpoint": "/api/v1/economy/survey/bls_series",
+    "runButton": false,
+    "gridData": {
+      "w": 40,
+      "h": 15
+    },
+    "data": {
+      "dataKey": "results",
+      "table": {
+        "showAll": true,
+        "columnsDefs": [
+          {
+            "field": "date",
+            "pinned": "left",
+            "formatterFn": null,
+            "headerName": "Date",
+            "headerTooltip": "The date of the data.",
+            "cellDataType": "date"
+          },
+          {
+            "field": "symbol",
+            "pinned": "left",
+            "formatterFn": "none",
+            "headerName": "Symbol",
+            "headerTooltip": "Symbol representing the entity requested in the data.",
+            "cellDataType": "text",
+            "renderFn": null
+          },
+          {
+            "field": "title",
+            "formatterFn": null,
+            "headerName": "Title",
+            "headerTooltip": "Title of the series.",
+            "cellDataType": "text"
+          },
+          {
+            "field": "value",
+            "formatterFn": null,
+            "headerName": "Value",
+            "headerTooltip": "Observation value for the symbol and date.",
+            "cellDataType": "number"
+          },
+          {
+            "field": "change_1_m",
+            "formatterFn": null,
+            "headerName": "Change 1 M",
+            "headerTooltip": "One month change in value.",
+            "cellDataType": "number"
+          },
+          {
+            "field": "change_3_m",
+            "formatterFn": null,
+            "headerName": "Change 3 M",
+            "headerTooltip": "Three month change in value.",
+            "cellDataType": "number"
+          },
+          {
+            "field": "change_6_m",
+            "formatterFn": null,
+            "headerName": "Change 6 M",
+            "headerTooltip": "Six month change in value.",
+            "cellDataType": "number"
+          },
+          {
+            "field": "change_12_m",
+            "formatterFn": null,
+            "headerName": "Change 12 M",
+            "headerTooltip": "One year change in value.",
+            "cellDataType": "number"
+          },
+          {
+            "field": "change_percent_1_m",
+            "formatterFn": "normalizedPercent",
+            "headerName": "Change Percent 1 M",
+            "headerTooltip": "One month change in percent.",
+            "cellDataType": "number",
+            "renderFn": "greenRed"
+          },
+          {
+            "field": "change_percent_3_m",
+            "formatterFn": "normalizedPercent",
+            "headerName": "Change Percent 3 M",
+            "headerTooltip": "Three month change in percent.",
+            "cellDataType": "number",
+            "renderFn": "greenRed"
+          },
+          {
+            "field": "change_percent_6_m",
+            "formatterFn": "normalizedPercent",
+            "headerName": "Change Percent 6 M",
+            "headerTooltip": "Six month change in percent.",
+            "cellDataType": "number",
+            "renderFn": "greenRed"
+          },
+          {
+            "field": "change_percent_12_m",
+            "formatterFn": "normalizedPercent",
+            "headerName": "Change Percent 12 M",
+            "headerTooltip": "One year change in percent.",
+            "cellDataType": "number",
+            "renderFn": "greenRed"
+          },
+          {
+            "field": "latest",
+            "formatterFn": null,
+            "headerName": "Latest",
+            "headerTooltip": "Latest value indicator.",
+            "cellDataType": "text"
+          },
+          {
+            "field": "footnotes",
+            "formatterFn": null,
+            "headerName": "Footnotes",
+            "headerTooltip": "Footnotes accompanying the value.",
+            "cellDataType": "text"
+          }
+        ],
+        "enableAdvanced": true
+      }
+    },
+    "source": [
+      "BLS"
+    ],
+    "subCategory": "Survey"
+  },
+  "bls_series_forecast": {
+    "name": "BLS Series Forecast (TimeGPT)",
+    "description": "Nixtla TimeGPT forecast of a BLS series, with 80% confidence band.",
+    "category": "Economy",
+    "subCategory": "Survey",
+    "type": "chart",
+    "endpoint": "/bls/bls_series_forecast",
+    "gridData": {
+      "w": 40,
+      "h": 15
+    },
+    "source": [
+      "BLS",
+      "Nixtla"
+    ],
+    "params": [
+      {
+        "paramName": "symbol",
+        "label": "Symbol",
+        "type": "text",
+        "value": "CES0000000001",
+        "description": "BLS series ID to forecast (click a row in BLS Search).",
+        "show": true
+      },
+      {
+        "paramName": "start_date",
+        "label": "Start Date",
+        "type": "date",
+        "value": "2016-01-01",
+        "description": "History start date.",
+        "show": true
+      },
+      [
+        {
+          "paramName": "horizon",
+          "label": "Horizon",
+          "type": "number",
+          "value": 12,
+          "description": "Number of periods to forecast.",
+          "show": true
+        },
+        {
+          "paramName": "model",
+          "label": "Model",
+          "type": "text",
+          "value": "timegpt-2.1",
+          "description": "Nixtla TimeGPT-2 family model",
+          "show": true,
+          "options": [
+            {
+              "label": "timegpt-2.1",
+              "value": "timegpt-2.1"
+            },
+            {
+              "label": "timegpt-2-pro",
+              "value": "timegpt-2-pro"
+            },
+            {
+              "label": "timegpt-2-lab",
+              "value": "timegpt-2-lab"
+            },
+            {
+              "label": "timegpt-2-mini",
+              "value": "timegpt-2-mini"
+            }
+          ]
+        },
+        {
+          "paramName": "level",
+          "label": "Confidence Level",
+          "type": "number",
+          "value": 80,
+          "description": "Confidence level (%) for the prediction interval.",
+          "show": true
+        },
+        {
+          "paramName": "finetune_steps",
+          "label": "Finetune Steps",
+          "type": "number",
+          "value": 0,
+          "description": "Number of finetuning steps (0 = zero-shot).",
+          "show": true
+        },
+        {
+          "paramName": "finetune_depth",
+          "label": "Finetune Depth",
+          "type": "number",
+          "value": 1,
+          "description": "Depth of finetuning, 1 (light) to 5 (heavy).",
+          "show": true
+        },
+        {
+          "paramName": "finetune_loss",
+          "label": "Finetune Loss",
+          "type": "text",
+          "value": "default",
+          "description": "Loss function used for finetuning.",
+          "show": true,
+          "options": [
+            {
+              "label": "default",
+              "value": "default"
+            },
+            {
+              "label": "mae",
+              "value": "mae"
+            },
+            {
+              "label": "mse",
+              "value": "mse"
+            },
+            {
+              "label": "rmse",
+              "value": "rmse"
+            },
+            {
+              "label": "mape",
+              "value": "mape"
+            },
+            {
+              "label": "smape",
+              "value": "smape"
+            }
+          ]
+        },
+        {
+          "paramName": "multivariate",
+          "label": "Multivariate",
+          "type": "boolean",
+          "value": false,
+          "description": "Use cross-series information when forecasting multiple series.",
+          "show": true
+        }
+      ]
+    ],
+    "runButton": true
+  }
+}

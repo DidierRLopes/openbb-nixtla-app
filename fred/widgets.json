@@ -1,0 +1,881 @@
+{
+  "economy_fred_search_fred_obb": {
+    "name": "Fred Search",
+    "description": "Search for FRED series or economic releases by ID or string.\n\nThis does not return the observation values, only the metadata.\nUse this function to find series IDs for `fred_series()`.",
+    "category": "Economy",
+    "type": "table",
+    "widgetId": "economy_fred_search_fred_obb",
+    "mcp_tool": {
+      "mcp_server": "Open Data Platform",
+      "tool_id": "economy_fred_search"
+    },
+    "params": [
+      {
+        "label": "Query",
+        "description": "The search word(s).",
+        "optional": true,
+        "type": "text",
+        "value": null,
+        "show": true,
+        "paramName": "query"
+      },
+      {
+        "label": "Search Type",
+        "description": "The type of search to perform. Automatically set to 'release' when a 'release_id' is provided.",
+        "optional": true,
+        "type": "text",
+        "value": "full_text",
+        "show": true,
+        "options": [
+          {
+            "label": "full_text",
+            "value": "full_text"
+          },
+          {
+            "label": "series_id",
+            "value": "series_id"
+          },
+          {
+            "label": "release",
+            "value": "release"
+          }
+        ],
+        "paramName": "search_type"
+      },
+      {
+        "label": "Release ID",
+        "description": "A specific release ID to target.",
+        "optional": true,
+        "type": "text",
+        "value": null,
+        "show": true,
+        "paramName": "release_id"
+      },
+      {
+        "label": "Limit",
+        "description": "The number of data entries to return. (1-1000)",
+        "optional": true,
+        "type": "number",
+        "value": null,
+        "show": true,
+        "paramName": "limit"
+      },
+      {
+        "label": "Offset",
+        "description": "Offset the results in conjunction with limit. This parameter is ignored When search_type is 'release'.",
+        "optional": true,
+        "type": "number",
+        "value": 0,
+        "show": true,
+        "paramName": "offset"
+      },
+      {
+        "label": "Order By",
+        "description": "Order the results by a specific attribute. The default is 'observation_end'.",
+        "optional": true,
+        "type": "text",
+        "value": "observation_end",
+        "show": true,
+        "options": [
+          {
+            "label": "search_rank",
+            "value": "search_rank"
+          },
+          {
+            "label": "series_id",
+            "value": "series_id"
+          },
+          {
+            "label": "title",
+            "value": "title"
+          },
+          {
+            "label": "units",
+            "value": "units"
+          },
+          {
+            "label": "frequency",
+            "value": "frequency"
+          },
+          {
+            "label": "seasonal_adjustment",
+            "value": "seasonal_adjustment"
+          },
+          {
+            "label": "realtime_start",
+            "value": "realtime_start"
+          },
+          {
+            "label": "realtime_end",
+            "value": "realtime_end"
+          },
+          {
+            "label": "last_updated",
+            "value": "last_updated"
+          },
+          {
+            "label": "observation_start",
+            "value": "observation_start"
+          },
+          {
+            "label": "observation_end",
+            "value": "observation_end"
+          },
+          {
+            "label": "popularity",
+            "value": "popularity"
+          },
+          {
+            "label": "group_popularity",
+            "value": "group_popularity"
+          }
+        ],
+        "paramName": "order_by"
+      },
+      {
+        "label": "Sort Order",
+        "description": "Sort the 'order_by' item in ascending or descending order. The default is 'desc'.",
+        "optional": true,
+        "type": "text",
+        "value": "desc",
+        "show": true,
+        "options": [
+          {
+            "label": "asc",
+            "value": "asc"
+          },
+          {
+            "label": "desc",
+            "value": "desc"
+          }
+        ],
+        "paramName": "sort_order"
+      },
+      {
+        "label": "Filter Variable",
+        "description": "Filter by an attribute.",
+        "optional": true,
+        "type": "text",
+        "value": null,
+        "show": true,
+        "options": [
+          {
+            "label": "frequency",
+            "value": "frequency"
+          },
+          {
+            "label": "units",
+            "value": "units"
+          },
+          {
+            "label": "seasonal_adjustment",
+            "value": "seasonal_adjustment"
+          }
+        ],
+        "paramName": "filter_variable"
+      },
+      {
+        "label": "Filter Value",
+        "description": "String value to filter the variable by.  Used in conjunction with filter_variable. This parameter is ignored when search_type is 'release'.",
+        "optional": true,
+        "type": "text",
+        "value": null,
+        "show": true,
+        "paramName": "filter_value"
+      },
+      {
+        "label": "Tag Names",
+        "description": "A semicolon delimited list of tag names that series match all of.  Example: 'japan;imports' This parameter is ignored when search_type is 'release'. Multiple comma separated items allowed.",
+        "optional": true,
+        "type": "text",
+        "value": null,
+        "show": true,
+        "multiSelect": true,
+        "paramName": "tag_names"
+      },
+      {
+        "label": "Exclude Tag Names",
+        "description": "A semicolon delimited list of tag names that series match none of.  Example: 'imports;services'. Requires that variable tag_names also be set to limit the number of matching series. This parameter is ignored when search_type is 'release'. Multiple comma separated items allowed.",
+        "optional": true,
+        "type": "text",
+        "value": null,
+        "show": true,
+        "multiSelect": true,
+        "paramName": "exclude_tag_names"
+      },
+      {
+        "label": "Series ID",
+        "description": "A FRED Series ID to return series group information for. This returns the required information to query for regional data. Not all series that are in FRED have geographical data. Entering a value for series_id will override all other parameters. Multiple series_ids can be separated by commas.",
+        "optional": true,
+        "type": "text",
+        "value": null,
+        "show": true,
+        "paramName": "series_id"
+      },
+      {
+        "paramName": "provider",
+        "value": "fred",
+        "show": false
+      },
+      {
+        "paramName": "symbol",
+        "label": "Symbol",
+        "type": "text",
+        "value": "PCE,RPI,PCENOW",
+        "show": false
+      }
+    ],
+    "endpoint": "/api/v1/economy/fred_search",
+    "runButton": false,
+    "gridData": {
+      "w": 40,
+      "h": 15
+    },
+    "data": {
+      "dataKey": "results",
+      "table": {
+        "showAll": true,
+        "columnsDefs": [
+          {
+            "field": "release_id",
+            "formatterFn": null,
+            "headerName": "Release ID",
+            "headerTooltip": "The release ID for queries.",
+            "cellDataType": "text"
+          },
+          {
+            "field": "series_id",
+            "formatterFn": null,
+            "headerName": "Series ID",
+            "headerTooltip": "The series ID for the item in the release.",
+            "cellDataType": "text",
+            "renderFn": "cellOnClick",
+            "renderFnParams": {
+              "actionType": "groupBy",
+              "groupBy": {
+                "paramName": "symbol",
+                "valueField": "series_id"
+              }
+            }
+          },
+          {
+            "field": "series_group",
+            "formatterFn": null,
+            "headerName": "Series Group",
+            "headerTooltip": "The series group ID of the series. This value is used to query for regional data.",
+            "cellDataType": "text"
+          },
+          {
+            "field": "region_type",
+            "formatterFn": null,
+            "headerName": "Region Type",
+            "headerTooltip": "The region type of the series.",
+            "cellDataType": "text"
+          },
+          {
+            "field": "name",
+            "formatterFn": null,
+            "headerName": "Name",
+            "headerTooltip": "The name of the release.",
+            "cellDataType": "text"
+          },
+          {
+            "field": "title",
+            "formatterFn": null,
+            "headerName": "Title",
+            "headerTooltip": "The title of the series.",
+            "cellDataType": "text"
+          },
+          {
+            "field": "observation_start",
+            "formatterFn": null,
+            "headerName": "Observation Start",
+            "headerTooltip": "The date of the first observation in the series.",
+            "cellDataType": "date"
+          },
+          {
+            "field": "observation_end",
+            "formatterFn": null,
+            "headerName": "Observation End",
+            "headerTooltip": "The date of the last observation in the series.",
+            "cellDataType": "date"
+          },
+          {
+            "field": "frequency",
+            "formatterFn": null,
+            "headerName": "Frequency",
+            "headerTooltip": "The frequency of the data.",
+            "cellDataType": "text"
+          },
+          {
+            "field": "frequency_short",
+            "formatterFn": null,
+            "headerName": "Frequency Short",
+            "headerTooltip": "Short form of the data frequency.",
+            "cellDataType": "text"
+          },
+          {
+            "field": "units",
+            "formatterFn": null,
+            "headerName": "Units",
+            "headerTooltip": "The units of the data.",
+            "cellDataType": "text"
+          },
+          {
+            "field": "units_short",
+            "formatterFn": null,
+            "headerName": "Units Short",
+            "headerTooltip": "Short form of the data units.",
+            "cellDataType": "text"
+          },
+          {
+            "field": "seasonal_adjustment",
+            "formatterFn": null,
+            "headerName": "Seasonal Adjustment",
+            "headerTooltip": "The seasonal adjustment of the data.",
+            "cellDataType": "text"
+          },
+          {
+            "field": "seasonal_adjustment_short",
+            "formatterFn": null,
+            "headerName": "Seasonal Adjustment Short",
+            "headerTooltip": "Short form of the data seasonal adjustment.",
+            "cellDataType": "text"
+          },
+          {
+            "field": "last_updated",
+            "formatterFn": null,
+            "headerName": "Last Updated",
+            "headerTooltip": "The datetime of the last update to the data.",
+            "cellDataType": "date"
+          },
+          {
+            "field": "popularity",
+            "formatterFn": null,
+            "headerName": "Popularity",
+            "headerTooltip": "Popularity of the series",
+            "cellDataType": "number"
+          },
+          {
+            "field": "group_popularity",
+            "formatterFn": null,
+            "headerName": "Group Popularity",
+            "headerTooltip": "Group popularity of the release",
+            "cellDataType": "number"
+          },
+          {
+            "field": "realtime_start",
+            "formatterFn": null,
+            "headerName": "Realtime Start",
+            "headerTooltip": "The realtime start date of the series.",
+            "cellDataType": "date"
+          },
+          {
+            "field": "realtime_end",
+            "formatterFn": null,
+            "headerName": "Realtime End",
+            "headerTooltip": "The realtime end date of the series.",
+            "cellDataType": "date"
+          },
+          {
+            "field": "notes",
+            "formatterFn": null,
+            "headerName": "Notes",
+            "headerTooltip": "Description of the release.",
+            "cellDataType": "text"
+          },
+          {
+            "field": "press_release",
+            "formatterFn": null,
+            "headerName": "Press Release",
+            "headerTooltip": "If the release is a press release.",
+            "cellDataType": "text"
+          },
+          {
+            "field": "url",
+            "formatterFn": null,
+            "headerName": "URL",
+            "headerTooltip": "URL to the release.",
+            "cellDataType": "text"
+          }
+        ],
+        "enableAdvanced": true
+      }
+    },
+    "source": [
+      "FRED"
+    ],
+    "subCategory": "FRED Search"
+  },
+  "economy_fred_series_fred_obb": {
+    "name": "Fred Series",
+    "description": "Get data by series ID from FRED.",
+    "category": "Economy",
+    "type": "table",
+    "widgetId": "economy_fred_series_fred_obb",
+    "mcp_tool": {
+      "mcp_server": "Open Data Platform",
+      "tool_id": "economy_fred_series"
+    },
+    "params": [
+      {
+        "label": "Symbol",
+        "description": "Symbol to get data for. Multiple comma separated items allowed.",
+        "optional": false,
+        "type": "text",
+        "value": null,
+        "show": true,
+        "multiSelect": true,
+        "paramName": "symbol",
+        "multiple": true,
+        "style": {
+          "popupWidth": 400
+        }
+      },
+      {
+        "label": "Start Date",
+        "description": "Start date of the data, in YYYY-MM-DD format.",
+        "optional": true,
+        "type": "date",
+        "value": null,
+        "show": true,
+        "paramName": "start_date"
+      },
+      {
+        "label": "End Date",
+        "description": "End date of the data, in YYYY-MM-DD format.",
+        "optional": true,
+        "type": "date",
+        "value": null,
+        "show": true,
+        "paramName": "end_date"
+      },
+      {
+        "label": "Limit",
+        "description": "The number of data entries to return.",
+        "optional": true,
+        "type": "number",
+        "value": 100000,
+        "show": true,
+        "paramName": "limit"
+      },
+      {
+        "label": "Frequency",
+        "description": "Frequency aggregation to convert high frequency data to lower frequency.\n    None = No change\n    a = Annual\n    q = Quarterly\n    m = Monthly\n    w = Weekly\n    d = Daily\n    wef = Weekly, Ending Friday\n    weth = Weekly, Ending Thursday\n    wew = Weekly, Ending Wednesday\n    wetu = Weekly, Ending Tuesday\n    wem = Weekly, Ending Monday\n    wesu = Weekly, Ending Sunday\n    wesa = Weekly, Ending Saturday\n    bwew = Biweekly, Ending Wednesday\n    bwem = Biweekly, Ending Monday",
+        "optional": true,
+        "type": "text",
+        "value": null,
+        "show": true,
+        "options": [
+          {
+            "label": "a",
+            "value": "a"
+          },
+          {
+            "label": "q",
+            "value": "q"
+          },
+          {
+            "label": "m",
+            "value": "m"
+          },
+          {
+            "label": "w",
+            "value": "w"
+          },
+          {
+            "label": "d",
+            "value": "d"
+          },
+          {
+            "label": "wef",
+            "value": "wef"
+          },
+          {
+            "label": "weth",
+            "value": "weth"
+          },
+          {
+            "label": "wew",
+            "value": "wew"
+          },
+          {
+            "label": "wetu",
+            "value": "wetu"
+          },
+          {
+            "label": "wem",
+            "value": "wem"
+          },
+          {
+            "label": "wesu",
+            "value": "wesu"
+          },
+          {
+            "label": "wesa",
+            "value": "wesa"
+          },
+          {
+            "label": "bwew",
+            "value": "bwew"
+          },
+          {
+            "label": "bwem",
+            "value": "bwem"
+          }
+        ],
+        "paramName": "frequency"
+      },
+      {
+        "label": "Aggregation Method",
+        "description": "A key that indicates the aggregation method used for frequency aggregation.\n        This parameter has no affect if the frequency parameter is not set.\n        avg = Average\n        sum = Sum\n        eop = End of Period",
+        "optional": true,
+        "type": "text",
+        "value": "eop",
+        "show": true,
+        "options": [
+          {
+            "label": "avg",
+            "value": "avg"
+          },
+          {
+            "label": "sum",
+            "value": "sum"
+          },
+          {
+            "label": "eop",
+            "value": "eop"
+          }
+        ],
+        "paramName": "aggregation_method"
+      },
+      {
+        "label": "Transform",
+        "description": "Transformation type\n    None = No transformation\n    chg = Change\n    ch1 = Change from Year Ago\n    pch = Percent Change\n    pc1 = Percent Change from Year Ago\n    pca = Compounded Annual Rate of Change\n    cch = Continuously Compounded Rate of Change\n    cca = Continuously Compounded Annual Rate of Change\n    log = Natural Log",
+        "optional": true,
+        "type": "text",
+        "value": null,
+        "show": true,
+        "options": [
+          {
+            "label": "chg",
+            "value": "chg"
+          },
+          {
+            "label": "ch1",
+            "value": "ch1"
+          },
+          {
+            "label": "pch",
+            "value": "pch"
+          },
+          {
+            "label": "pc1",
+            "value": "pc1"
+          },
+          {
+            "label": "pca",
+            "value": "pca"
+          },
+          {
+            "label": "cch",
+            "value": "cch"
+          },
+          {
+            "label": "cca",
+            "value": "cca"
+          },
+          {
+            "label": "log",
+            "value": "log"
+          }
+        ],
+        "paramName": "transform"
+      },
+      {
+        "paramName": "provider",
+        "value": "fred",
+        "show": false
+      }
+    ],
+    "endpoint": "/api/v1/economy/fred_series",
+    "runButton": false,
+    "gridData": {
+      "w": 40,
+      "h": 15
+    },
+    "data": {
+      "dataKey": "results",
+      "table": {
+        "showAll": true,
+        "columnsDefs": [
+          {
+            "field": "date",
+            "pinned": "left",
+            "formatterFn": null,
+            "headerName": "Date",
+            "headerTooltip": "The date of the data.",
+            "cellDataType": "date"
+          }
+        ],
+        "enableAdvanced": true
+      }
+    },
+    "source": [
+      "FRED"
+    ],
+    "subCategory": "FRED Series"
+  },
+  "fred_series_forecast": {
+    "name": "FRED Series Forecast (TimeGPT)",
+    "description": "Nixtla TimeGPT forecast of FRED series. The first series is the target; additional series act as exogenous drivers, or enable Multivariate to forecast all series jointly.",
+    "category": "Economy",
+    "subCategory": "FRED",
+    "type": "chart",
+    "endpoint": "/fred/fred_series_forecast",
+    "runButton": true,
+    "gridData": {
+      "w": 40,
+      "h": 15
+    },
+    "source": [
+      "FRED",
+      "Nixtla"
+    ],
+    "params": [
+      {
+        "paramName": "symbol",
+        "label": "Symbol",
+        "type": "text",
+        "value": "PCE,RPI,PCENOW",
+        "description": "FRED series IDs, comma separated. First one is the forecast target.",
+        "show": true,
+        "multiSelect": true,
+        "multiple": true,
+        "style": {
+          "popupWidth": 400
+        }
+      },
+      {
+        "paramName": "start_date",
+        "label": "Start Date",
+        "type": "date",
+        "value": "2010-01-01",
+        "description": "History start date.",
+        "show": true
+      },
+      {
+        "label": "Frequency",
+        "description": "Frequency aggregation to convert high frequency data to lower frequency.\n    None = No change\n    a = Annual\n    q = Quarterly\n    m = Monthly\n    w = Weekly\n    d = Daily\n    wef = Weekly, Ending Friday\n    weth = Weekly, Ending Thursday\n    wew = Weekly, Ending Wednesday\n    wetu = Weekly, Ending Tuesday\n    wem = Weekly, Ending Monday\n    wesu = Weekly, Ending Sunday\n    wesa = Weekly, Ending Saturday\n    bwew = Biweekly, Ending Wednesday\n    bwem = Biweekly, Ending Monday",
+        "optional": true,
+        "type": "text",
+        "value": "q",
+        "show": true,
+        "options": [
+          {
+            "label": "a",
+            "value": "a"
+          },
+          {
+            "label": "q",
+            "value": "q"
+          },
+          {
+            "label": "m",
+            "value": "m"
+          },
+          {
+            "label": "w",
+            "value": "w"
+          },
+          {
+            "label": "d",
+            "value": "d"
+          },
+          {
+            "label": "wef",
+            "value": "wef"
+          },
+          {
+            "label": "weth",
+            "value": "weth"
+          },
+          {
+            "label": "wew",
+            "value": "wew"
+          },
+          {
+            "label": "wetu",
+            "value": "wetu"
+          },
+          {
+            "label": "wem",
+            "value": "wem"
+          },
+          {
+            "label": "wesu",
+            "value": "wesu"
+          },
+          {
+            "label": "wesa",
+            "value": "wesa"
+          },
+          {
+            "label": "bwew",
+            "value": "bwew"
+          },
+          {
+            "label": "bwem",
+            "value": "bwem"
+          }
+        ],
+        "paramName": "frequency"
+      },
+      {
+        "label": "Transform",
+        "description": "Transformation type\n    None = No transformation\n    chg = Change\n    ch1 = Change from Year Ago\n    pch = Percent Change\n    pc1 = Percent Change from Year Ago\n    pca = Compounded Annual Rate of Change\n    cch = Continuously Compounded Rate of Change\n    cca = Continuously Compounded Annual Rate of Change\n    log = Natural Log",
+        "optional": true,
+        "type": "text",
+        "value": "pc1",
+        "show": true,
+        "options": [
+          {
+            "label": "chg",
+            "value": "chg"
+          },
+          {
+            "label": "ch1",
+            "value": "ch1"
+          },
+          {
+            "label": "pch",
+            "value": "pch"
+          },
+          {
+            "label": "pc1",
+            "value": "pc1"
+          },
+          {
+            "label": "pca",
+            "value": "pca"
+          },
+          {
+            "label": "cch",
+            "value": "cch"
+          },
+          {
+            "label": "cca",
+            "value": "cca"
+          },
+          {
+            "label": "log",
+            "value": "log"
+          }
+        ],
+        "paramName": "transform"
+      },
+      [
+        {
+          "paramName": "horizon",
+          "label": "Horizon",
+          "type": "number",
+          "value": 12,
+          "description": "Number of periods to forecast.",
+          "show": true
+        },
+        {
+          "paramName": "model",
+          "label": "Model",
+          "type": "text",
+          "value": "timegpt-2.1",
+          "description": "Nixtla TimeGPT-2 family model",
+          "show": true,
+          "options": [
+            {
+              "label": "timegpt-2.1",
+              "value": "timegpt-2.1"
+            },
+            {
+              "label": "timegpt-2-pro",
+              "value": "timegpt-2-pro"
+            },
+            {
+              "label": "timegpt-2-lab",
+              "value": "timegpt-2-lab"
+            },
+            {
+              "label": "timegpt-2-mini",
+              "value": "timegpt-2-mini"
+            }
+          ]
+        },
+        {
+          "paramName": "level",
+          "label": "Confidence Level",
+          "type": "number",
+          "value": 80,
+          "description": "Confidence level (%) for the prediction interval.",
+          "show": true
+        },
+        {
+          "paramName": "finetune_steps",
+          "label": "Finetune Steps",
+          "type": "number",
+          "value": 0,
+          "description": "Number of finetuning steps (0 = zero-shot).",
+          "show": true
+        },
+        {
+          "paramName": "finetune_depth",
+          "label": "Finetune Depth",
+          "type": "number",
+          "value": 1,
+          "description": "Depth of finetuning, 1 (light) to 5 (heavy).",
+          "show": true
+        },
+        {
+          "paramName": "finetune_loss",
+          "label": "Finetune Loss",
+          "type": "text",
+          "value": "default",
+          "description": "Loss function used for finetuning.",
+          "show": true,
+          "options": [
+            {
+              "label": "default",
+              "value": "default"
+            },
+            {
+              "label": "mae",
+              "value": "mae"
+            },
+            {
+              "label": "mse",
+              "value": "mse"
+            },
+            {
+              "label": "rmse",
+              "value": "rmse"
+            },
+            {
+              "label": "mape",
+              "value": "mape"
+            },
+            {
+              "label": "smape",
+              "value": "smape"
+            }
+          ]
+        },
+        {
+          "paramName": "multivariate",
+          "label": "Multivariate",
+          "type": "boolean",
+          "value": true,
+          "description": "Forecast all series jointly using cross-series information. When off, the first series is the target and the rest are historical exogenous drivers.",
+          "show": true
+        }
+      ]
+    ]
+  }
+}

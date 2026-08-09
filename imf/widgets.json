@@ -1,0 +1,4157 @@
+{
+  "economy_direction_of_trade_imf_obb": {
+    "name": "Direction Of Trade",
+    "description": "Get Direction Of Trade Statistics from the IMF database.\n\nThe Direction of Trade Statistics (DOTS) presents the value of merchandise exports and\nimports disaggregated according to a country's primary trading partners.\nArea and world aggregates are included in the display of trade flows between major areas of the world.\nReported data is supplemented by estimates whenever such data is not available or current.\nImports are reported on a cost, insurance and freight (CIF) basis\nand exports are reported on a free on board (FOB) basis.\nTime series data includes estimates derived from reports of partner countries\nfor non-reporting and slow-reporting countries.",
+    "category": "Economy",
+    "type": "table",
+    "widgetId": "economy_direction_of_trade_imf_obb",
+    "mcp_tool": {
+      "mcp_server": "Open Data Platform",
+      "tool_id": "economy_direction_of_trade"
+    },
+    "params": [
+      {
+        "label": "Country",
+        "description": "The country to get data. None is an equiavlent to 'all'. If 'all' is used, the counterpart field cannot be 'all'. Multiple comma separated items allowed.",
+        "optional": true,
+        "type": "text",
+        "value": "united_states",
+        "show": true,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "afghanistan",
+            "value": "afghanistan"
+          },
+          {
+            "label": "albania",
+            "value": "albania"
+          },
+          {
+            "label": "algeria",
+            "value": "algeria"
+          },
+          {
+            "label": "american_samoa",
+            "value": "american_samoa"
+          },
+          {
+            "label": "angola",
+            "value": "angola"
+          },
+          {
+            "label": "anguilla",
+            "value": "anguilla"
+          },
+          {
+            "label": "antigua_and_barbuda",
+            "value": "antigua_and_barbuda"
+          },
+          {
+            "label": "argentina",
+            "value": "argentina"
+          },
+          {
+            "label": "armenia",
+            "value": "armenia"
+          },
+          {
+            "label": "aruba",
+            "value": "aruba"
+          },
+          {
+            "label": "australia",
+            "value": "australia"
+          },
+          {
+            "label": "austria",
+            "value": "austria"
+          },
+          {
+            "label": "azerbaijan",
+            "value": "azerbaijan"
+          },
+          {
+            "label": "bahamas",
+            "value": "bahamas"
+          },
+          {
+            "label": "bahrain",
+            "value": "bahrain"
+          },
+          {
+            "label": "bangladesh",
+            "value": "bangladesh"
+          },
+          {
+            "label": "barbados",
+            "value": "barbados"
+          },
+          {
+            "label": "belarus",
+            "value": "belarus"
+          },
+          {
+            "label": "belgium",
+            "value": "belgium"
+          },
+          {
+            "label": "belize",
+            "value": "belize"
+          },
+          {
+            "label": "benin",
+            "value": "benin"
+          },
+          {
+            "label": "bermuda",
+            "value": "bermuda"
+          },
+          {
+            "label": "bhutan",
+            "value": "bhutan"
+          },
+          {
+            "label": "bolivia",
+            "value": "bolivia"
+          },
+          {
+            "label": "bosnia_and_herzegovina",
+            "value": "bosnia_and_herzegovina"
+          },
+          {
+            "label": "botswana",
+            "value": "botswana"
+          },
+          {
+            "label": "brazil",
+            "value": "brazil"
+          },
+          {
+            "label": "brunei_darussalam",
+            "value": "brunei_darussalam"
+          },
+          {
+            "label": "bulgaria",
+            "value": "bulgaria"
+          },
+          {
+            "label": "burkina_faso",
+            "value": "burkina_faso"
+          },
+          {
+            "label": "burundi",
+            "value": "burundi"
+          },
+          {
+            "label": "cabo_verde",
+            "value": "cabo_verde"
+          },
+          {
+            "label": "cambodia",
+            "value": "cambodia"
+          },
+          {
+            "label": "cameroon",
+            "value": "cameroon"
+          },
+          {
+            "label": "canada",
+            "value": "canada"
+          },
+          {
+            "label": "central_african_republic",
+            "value": "central_african_republic"
+          },
+          {
+            "label": "chad",
+            "value": "chad"
+          },
+          {
+            "label": "chile",
+            "value": "chile"
+          },
+          {
+            "label": "china",
+            "value": "china"
+          },
+          {
+            "label": "colombia",
+            "value": "colombia"
+          },
+          {
+            "label": "comoros",
+            "value": "comoros"
+          },
+          {
+            "label": "congo",
+            "value": "congo"
+          },
+          {
+            "label": "costa_rica",
+            "value": "costa_rica"
+          },
+          {
+            "label": "croatia",
+            "value": "croatia"
+          },
+          {
+            "label": "cuba",
+            "value": "cuba"
+          },
+          {
+            "label": "cura\u00e7ao",
+            "value": "cura\u00e7ao"
+          },
+          {
+            "label": "cyprus",
+            "value": "cyprus"
+          },
+          {
+            "label": "czech_republic",
+            "value": "czech_republic"
+          },
+          {
+            "label": "czechoslovakia",
+            "value": "czechoslovakia"
+          },
+          {
+            "label": "c\u00f4te_d'ivoire",
+            "value": "c\u00f4te_d'ivoire"
+          },
+          {
+            "label": "denmark",
+            "value": "denmark"
+          },
+          {
+            "label": "djibouti",
+            "value": "djibouti"
+          },
+          {
+            "label": "dominica",
+            "value": "dominica"
+          },
+          {
+            "label": "dominican_republic",
+            "value": "dominican_republic"
+          },
+          {
+            "label": "ecuador",
+            "value": "ecuador"
+          },
+          {
+            "label": "egypt",
+            "value": "egypt"
+          },
+          {
+            "label": "el_salvador",
+            "value": "el_salvador"
+          },
+          {
+            "label": "equatorial_guinea",
+            "value": "equatorial_guinea"
+          },
+          {
+            "label": "eritrea",
+            "value": "eritrea"
+          },
+          {
+            "label": "estonia",
+            "value": "estonia"
+          },
+          {
+            "label": "eswatini",
+            "value": "eswatini"
+          },
+          {
+            "label": "ethiopia",
+            "value": "ethiopia"
+          },
+          {
+            "label": "falkland_islands",
+            "value": "falkland_islands"
+          },
+          {
+            "label": "faroe_islands",
+            "value": "faroe_islands"
+          },
+          {
+            "label": "fiji",
+            "value": "fiji"
+          },
+          {
+            "label": "finland",
+            "value": "finland"
+          },
+          {
+            "label": "france",
+            "value": "france"
+          },
+          {
+            "label": "french_polynesia",
+            "value": "french_polynesia"
+          },
+          {
+            "label": "gabon",
+            "value": "gabon"
+          },
+          {
+            "label": "gambia",
+            "value": "gambia"
+          },
+          {
+            "label": "georgia",
+            "value": "georgia"
+          },
+          {
+            "label": "german_democratic_republic",
+            "value": "german_democratic_republic"
+          },
+          {
+            "label": "germany",
+            "value": "germany"
+          },
+          {
+            "label": "ghana",
+            "value": "ghana"
+          },
+          {
+            "label": "gibraltar",
+            "value": "gibraltar"
+          },
+          {
+            "label": "greece",
+            "value": "greece"
+          },
+          {
+            "label": "greenland",
+            "value": "greenland"
+          },
+          {
+            "label": "grenada",
+            "value": "grenada"
+          },
+          {
+            "label": "guam",
+            "value": "guam"
+          },
+          {
+            "label": "guatemala",
+            "value": "guatemala"
+          },
+          {
+            "label": "guinea",
+            "value": "guinea"
+          },
+          {
+            "label": "guinea_bissau",
+            "value": "guinea_bissau"
+          },
+          {
+            "label": "guyana",
+            "value": "guyana"
+          },
+          {
+            "label": "haiti",
+            "value": "haiti"
+          },
+          {
+            "label": "holy_see",
+            "value": "holy_see"
+          },
+          {
+            "label": "honduras",
+            "value": "honduras"
+          },
+          {
+            "label": "hong_kong_special_administrative_region",
+            "value": "hong_kong_special_administrative_region"
+          },
+          {
+            "label": "hungary",
+            "value": "hungary"
+          },
+          {
+            "label": "iceland",
+            "value": "iceland"
+          },
+          {
+            "label": "india",
+            "value": "india"
+          },
+          {
+            "label": "indonesia",
+            "value": "indonesia"
+          },
+          {
+            "label": "iran",
+            "value": "iran"
+          },
+          {
+            "label": "iraq",
+            "value": "iraq"
+          },
+          {
+            "label": "ireland",
+            "value": "ireland"
+          },
+          {
+            "label": "israel",
+            "value": "israel"
+          },
+          {
+            "label": "italy",
+            "value": "italy"
+          },
+          {
+            "label": "jamaica",
+            "value": "jamaica"
+          },
+          {
+            "label": "japan",
+            "value": "japan"
+          },
+          {
+            "label": "jordan",
+            "value": "jordan"
+          },
+          {
+            "label": "kazakhstan",
+            "value": "kazakhstan"
+          },
+          {
+            "label": "kenya",
+            "value": "kenya"
+          },
+          {
+            "label": "kiribati",
+            "value": "kiribati"
+          },
+          {
+            "label": "korea",
+            "value": "korea"
+          },
+          {
+            "label": "kosovo",
+            "value": "kosovo"
+          },
+          {
+            "label": "kuwait",
+            "value": "kuwait"
+          },
+          {
+            "label": "kyrgyz_republic",
+            "value": "kyrgyz_republic"
+          },
+          {
+            "label": "lao_people's_democratic_republic",
+            "value": "lao_people's_democratic_republic"
+          },
+          {
+            "label": "latvia",
+            "value": "latvia"
+          },
+          {
+            "label": "lebanon",
+            "value": "lebanon"
+          },
+          {
+            "label": "lesotho",
+            "value": "lesotho"
+          },
+          {
+            "label": "liberia",
+            "value": "liberia"
+          },
+          {
+            "label": "libya",
+            "value": "libya"
+          },
+          {
+            "label": "lithuania",
+            "value": "lithuania"
+          },
+          {
+            "label": "luxembourg",
+            "value": "luxembourg"
+          },
+          {
+            "label": "macao_special_administrative_region",
+            "value": "macao_special_administrative_region"
+          },
+          {
+            "label": "madagascar",
+            "value": "madagascar"
+          },
+          {
+            "label": "malawi",
+            "value": "malawi"
+          },
+          {
+            "label": "malaysia",
+            "value": "malaysia"
+          },
+          {
+            "label": "maldives",
+            "value": "maldives"
+          },
+          {
+            "label": "mali",
+            "value": "mali"
+          },
+          {
+            "label": "malta",
+            "value": "malta"
+          },
+          {
+            "label": "marshall_islands",
+            "value": "marshall_islands"
+          },
+          {
+            "label": "mauritania",
+            "value": "mauritania"
+          },
+          {
+            "label": "mauritius",
+            "value": "mauritius"
+          },
+          {
+            "label": "mexico",
+            "value": "mexico"
+          },
+          {
+            "label": "micronesia",
+            "value": "micronesia"
+          },
+          {
+            "label": "moldova",
+            "value": "moldova"
+          },
+          {
+            "label": "mongolia",
+            "value": "mongolia"
+          },
+          {
+            "label": "montenegro",
+            "value": "montenegro"
+          },
+          {
+            "label": "montserrat",
+            "value": "montserrat"
+          },
+          {
+            "label": "morocco",
+            "value": "morocco"
+          },
+          {
+            "label": "mozambique",
+            "value": "mozambique"
+          },
+          {
+            "label": "myanmar",
+            "value": "myanmar"
+          },
+          {
+            "label": "namibia",
+            "value": "namibia"
+          },
+          {
+            "label": "nauru",
+            "value": "nauru"
+          },
+          {
+            "label": "nepal",
+            "value": "nepal"
+          },
+          {
+            "label": "netherlands_antilles",
+            "value": "netherlands_antilles"
+          },
+          {
+            "label": "netherlands",
+            "value": "netherlands"
+          },
+          {
+            "label": "new_caledonia",
+            "value": "new_caledonia"
+          },
+          {
+            "label": "new_zealand",
+            "value": "new_zealand"
+          },
+          {
+            "label": "nicaragua",
+            "value": "nicaragua"
+          },
+          {
+            "label": "niger",
+            "value": "niger"
+          },
+          {
+            "label": "nigeria",
+            "value": "nigeria"
+          },
+          {
+            "label": "north_macedonia",
+            "value": "north_macedonia"
+          },
+          {
+            "label": "norway",
+            "value": "norway"
+          },
+          {
+            "label": "oman",
+            "value": "oman"
+          },
+          {
+            "label": "pakistan",
+            "value": "pakistan"
+          },
+          {
+            "label": "palau",
+            "value": "palau"
+          },
+          {
+            "label": "panama",
+            "value": "panama"
+          },
+          {
+            "label": "papua_new_guinea",
+            "value": "papua_new_guinea"
+          },
+          {
+            "label": "paraguay",
+            "value": "paraguay"
+          },
+          {
+            "label": "peru",
+            "value": "peru"
+          },
+          {
+            "label": "philippines",
+            "value": "philippines"
+          },
+          {
+            "label": "poland",
+            "value": "poland"
+          },
+          {
+            "label": "portugal",
+            "value": "portugal"
+          },
+          {
+            "label": "qatar",
+            "value": "qatar"
+          },
+          {
+            "label": "romania",
+            "value": "romania"
+          },
+          {
+            "label": "russian_federation",
+            "value": "russian_federation"
+          },
+          {
+            "label": "rwanda",
+            "value": "rwanda"
+          },
+          {
+            "label": "samoa",
+            "value": "samoa"
+          },
+          {
+            "label": "san_marino",
+            "value": "san_marino"
+          },
+          {
+            "label": "saudi_arabia",
+            "value": "saudi_arabia"
+          },
+          {
+            "label": "senegal",
+            "value": "senegal"
+          },
+          {
+            "label": "serbia_and_montenegro",
+            "value": "serbia_and_montenegro"
+          },
+          {
+            "label": "serbia",
+            "value": "serbia"
+          },
+          {
+            "label": "seychelles",
+            "value": "seychelles"
+          },
+          {
+            "label": "sierra_leone",
+            "value": "sierra_leone"
+          },
+          {
+            "label": "singapore",
+            "value": "singapore"
+          },
+          {
+            "label": "sint_maarten",
+            "value": "sint_maarten"
+          },
+          {
+            "label": "slovak_republic",
+            "value": "slovak_republic"
+          },
+          {
+            "label": "slovenia",
+            "value": "slovenia"
+          },
+          {
+            "label": "solomon_islands",
+            "value": "solomon_islands"
+          },
+          {
+            "label": "somalia",
+            "value": "somalia"
+          },
+          {
+            "label": "south_africa",
+            "value": "south_africa"
+          },
+          {
+            "label": "south_sudan",
+            "value": "south_sudan"
+          },
+          {
+            "label": "spain",
+            "value": "spain"
+          },
+          {
+            "label": "sri_lanka",
+            "value": "sri_lanka"
+          },
+          {
+            "label": "st._kitts_and_nevis",
+            "value": "st._kitts_and_nevis"
+          },
+          {
+            "label": "st._lucia",
+            "value": "st._lucia"
+          },
+          {
+            "label": "st._vincent_and_the_grenadines",
+            "value": "st._vincent_and_the_grenadines"
+          },
+          {
+            "label": "sudan",
+            "value": "sudan"
+          },
+          {
+            "label": "suriname",
+            "value": "suriname"
+          },
+          {
+            "label": "sweden",
+            "value": "sweden"
+          },
+          {
+            "label": "switzerland",
+            "value": "switzerland"
+          },
+          {
+            "label": "syrian_arab_republic",
+            "value": "syrian_arab_republic"
+          },
+          {
+            "label": "s\u00e3o_tom\u00e9_and_pr\u00edncipe",
+            "value": "s\u00e3o_tom\u00e9_and_pr\u00edncipe"
+          },
+          {
+            "label": "tajikistan",
+            "value": "tajikistan"
+          },
+          {
+            "label": "tanzania",
+            "value": "tanzania"
+          },
+          {
+            "label": "thailand",
+            "value": "thailand"
+          },
+          {
+            "label": "timor_leste",
+            "value": "timor_leste"
+          },
+          {
+            "label": "togo",
+            "value": "togo"
+          },
+          {
+            "label": "tonga",
+            "value": "tonga"
+          },
+          {
+            "label": "trinidad_and_tobago",
+            "value": "trinidad_and_tobago"
+          },
+          {
+            "label": "tunisia",
+            "value": "tunisia"
+          },
+          {
+            "label": "turkmenistan",
+            "value": "turkmenistan"
+          },
+          {
+            "label": "tuvalu",
+            "value": "tuvalu"
+          },
+          {
+            "label": "t\u00fcrkiye",
+            "value": "t\u00fcrkiye"
+          },
+          {
+            "label": "uganda",
+            "value": "uganda"
+          },
+          {
+            "label": "ukraine",
+            "value": "ukraine"
+          },
+          {
+            "label": "union_of_soviet_socialist_republics",
+            "value": "union_of_soviet_socialist_republics"
+          },
+          {
+            "label": "united_arab_emirates",
+            "value": "united_arab_emirates"
+          },
+          {
+            "label": "united_kingdom",
+            "value": "united_kingdom"
+          },
+          {
+            "label": "united_states",
+            "value": "united_states"
+          },
+          {
+            "label": "uruguay",
+            "value": "uruguay"
+          },
+          {
+            "label": "uzbekistan",
+            "value": "uzbekistan"
+          },
+          {
+            "label": "vanuatu",
+            "value": "vanuatu"
+          },
+          {
+            "label": "venezuela",
+            "value": "venezuela"
+          },
+          {
+            "label": "vietnam",
+            "value": "vietnam"
+          },
+          {
+            "label": "west_bank_and_gaza",
+            "value": "west_bank_and_gaza"
+          },
+          {
+            "label": "yemen_arab_republic",
+            "value": "yemen_arab_republic"
+          },
+          {
+            "label": "yemen",
+            "value": "yemen"
+          },
+          {
+            "label": "yugoslavia",
+            "value": "yugoslavia"
+          },
+          {
+            "label": "zambia",
+            "value": "zambia"
+          },
+          {
+            "label": "zimbabwe",
+            "value": "zimbabwe"
+          },
+          {
+            "label": "advanced_economies",
+            "value": "advanced_economies"
+          },
+          {
+            "label": "africa",
+            "value": "africa"
+          },
+          {
+            "label": "cis",
+            "value": "cis"
+          },
+          {
+            "label": "emdes_by_source_of_export_earnings:_fuel",
+            "value": "emdes_by_source_of_export_earnings:_fuel"
+          },
+          {
+            "label": "emdes_by_source_of_export_earnings:_nonfuel",
+            "value": "emdes_by_source_of_export_earnings:_nonfuel"
+          },
+          {
+            "label": "emerging_market_and_developing_economies",
+            "value": "emerging_market_and_developing_economies"
+          },
+          {
+            "label": "emerging_and_developing_asia",
+            "value": "emerging_and_developing_asia"
+          },
+          {
+            "label": "emerging_and_developing_europe",
+            "value": "emerging_and_developing_europe"
+          },
+          {
+            "label": "euro_area",
+            "value": "euro_area"
+          },
+          {
+            "label": "europe",
+            "value": "europe"
+          },
+          {
+            "label": "european_union",
+            "value": "european_union"
+          },
+          {
+            "label": "latin_america_and_the_caribbean",
+            "value": "latin_america_and_the_caribbean"
+          },
+          {
+            "label": "middle_east",
+            "value": "middle_east"
+          },
+          {
+            "label": "middle_east_and_central_asia",
+            "value": "middle_east_and_central_asia"
+          },
+          {
+            "label": "sub_saharan_africa",
+            "value": "sub_saharan_africa"
+          },
+          {
+            "label": "world",
+            "value": "world"
+          },
+          {
+            "label": "belgium_luxembourg",
+            "value": "belgium_luxembourg"
+          },
+          {
+            "label": "other_countries_n.i.e.",
+            "value": "other_countries_n.i.e."
+          },
+          {
+            "label": "south_african_common_customs_area",
+            "value": "south_african_common_customs_area"
+          }
+        ],
+        "paramName": "country",
+        "style": {
+          "popupWidth": 600
+        }
+      },
+      {
+        "label": "Counterpart",
+        "description": "Counterpart country to the trade. None is an equiavlent to 'all'. If 'all' is used, the country field cannot be 'all'. Multiple comma separated items allowed.",
+        "optional": true,
+        "type": "text",
+        "value": "world",
+        "show": true,
+        "multiSelect": true,
+        "options": [
+          {
+            "label": "all",
+            "value": "all"
+          },
+          {
+            "label": "afghanistan",
+            "value": "afghanistan"
+          },
+          {
+            "label": "albania",
+            "value": "albania"
+          },
+          {
+            "label": "algeria",
+            "value": "algeria"
+          },
+          {
+            "label": "american_samoa",
+            "value": "american_samoa"
+          },
+          {
+            "label": "angola",
+            "value": "angola"
+          },
+          {
+            "label": "anguilla",
+            "value": "anguilla"
+          },
+          {
+            "label": "antigua_and_barbuda",
+            "value": "antigua_and_barbuda"
+          },
+          {
+            "label": "argentina",
+            "value": "argentina"
+          },
+          {
+            "label": "armenia",
+            "value": "armenia"
+          },
+          {
+            "label": "aruba",
+            "value": "aruba"
+          },
+          {
+            "label": "australia",
+            "value": "australia"
+          },
+          {
+            "label": "austria",
+            "value": "austria"
+          },
+          {
+            "label": "azerbaijan",
+            "value": "azerbaijan"
+          },
+          {
+            "label": "bahamas",
+            "value": "bahamas"
+          },
+          {
+            "label": "bahrain",
+            "value": "bahrain"
+          },
+          {
+            "label": "bangladesh",
+            "value": "bangladesh"
+          },
+          {
+            "label": "barbados",
+            "value": "barbados"
+          },
+          {
+            "label": "belarus",
+            "value": "belarus"
+          },
+          {
+            "label": "belgium",
+            "value": "belgium"
+          },
+          {
+            "label": "belize",
+            "value": "belize"
+          },
+          {
+            "label": "benin",
+            "value": "benin"
+          },
+          {
+            "label": "bermuda",
+            "value": "bermuda"
+          },
+          {
+            "label": "bhutan",
+            "value": "bhutan"
+          },
+          {
+            "label": "bolivia",
+            "value": "bolivia"
+          },
+          {
+            "label": "bosnia_and_herzegovina",
+            "value": "bosnia_and_herzegovina"
+          },
+          {
+            "label": "botswana",
+            "value": "botswana"
+          },
+          {
+            "label": "brazil",
+            "value": "brazil"
+          },
+          {
+            "label": "brunei_darussalam",
+            "value": "brunei_darussalam"
+          },
+          {
+            "label": "bulgaria",
+            "value": "bulgaria"
+          },
+          {
+            "label": "burkina_faso",
+            "value": "burkina_faso"
+          },
+          {
+            "label": "burundi",
+            "value": "burundi"
+          },
+          {
+            "label": "cabo_verde",
+            "value": "cabo_verde"
+          },
+          {
+            "label": "cambodia",
+            "value": "cambodia"
+          },
+          {
+            "label": "cameroon",
+            "value": "cameroon"
+          },
+          {
+            "label": "canada",
+            "value": "canada"
+          },
+          {
+            "label": "central_african_republic",
+            "value": "central_african_republic"
+          },
+          {
+            "label": "chad",
+            "value": "chad"
+          },
+          {
+            "label": "chile",
+            "value": "chile"
+          },
+          {
+            "label": "china",
+            "value": "china"
+          },
+          {
+            "label": "colombia",
+            "value": "colombia"
+          },
+          {
+            "label": "comoros",
+            "value": "comoros"
+          },
+          {
+            "label": "congo",
+            "value": "congo"
+          },
+          {
+            "label": "costa_rica",
+            "value": "costa_rica"
+          },
+          {
+            "label": "croatia",
+            "value": "croatia"
+          },
+          {
+            "label": "cuba",
+            "value": "cuba"
+          },
+          {
+            "label": "cura\u00e7ao",
+            "value": "cura\u00e7ao"
+          },
+          {
+            "label": "cyprus",
+            "value": "cyprus"
+          },
+          {
+            "label": "czech_republic",
+            "value": "czech_republic"
+          },
+          {
+            "label": "czechoslovakia",
+            "value": "czechoslovakia"
+          },
+          {
+            "label": "c\u00f4te_d'ivoire",
+            "value": "c\u00f4te_d'ivoire"
+          },
+          {
+            "label": "denmark",
+            "value": "denmark"
+          },
+          {
+            "label": "djibouti",
+            "value": "djibouti"
+          },
+          {
+            "label": "dominica",
+            "value": "dominica"
+          },
+          {
+            "label": "dominican_republic",
+            "value": "dominican_republic"
+          },
+          {
+            "label": "ecuador",
+            "value": "ecuador"
+          },
+          {
+            "label": "egypt",
+            "value": "egypt"
+          },
+          {
+            "label": "el_salvador",
+            "value": "el_salvador"
+          },
+          {
+            "label": "equatorial_guinea",
+            "value": "equatorial_guinea"
+          },
+          {
+            "label": "eritrea",
+            "value": "eritrea"
+          },
+          {
+            "label": "estonia",
+            "value": "estonia"
+          },
+          {
+            "label": "eswatini",
+            "value": "eswatini"
+          },
+          {
+            "label": "ethiopia",
+            "value": "ethiopia"
+          },
+          {
+            "label": "falkland_islands",
+            "value": "falkland_islands"
+          },
+          {
+            "label": "faroe_islands",
+            "value": "faroe_islands"
+          },
+          {
+            "label": "fiji",
+            "value": "fiji"
+          },
+          {
+            "label": "finland",
+            "value": "finland"
+          },
+          {
+            "label": "france",
+            "value": "france"
+          },
+          {
+            "label": "french_polynesia",
+            "value": "french_polynesia"
+          },
+          {
+            "label": "gabon",
+            "value": "gabon"
+          },
+          {
+            "label": "gambia",
+            "value": "gambia"
+          },
+          {
+            "label": "georgia",
+            "value": "georgia"
+          },
+          {
+            "label": "german_democratic_republic",
+            "value": "german_democratic_republic"
+          },
+          {
+            "label": "germany",
+            "value": "germany"
+          },
+          {
+            "label": "ghana",
+            "value": "ghana"
+          },
+          {
+            "label": "gibraltar",
+            "value": "gibraltar"
+          },
+          {
+            "label": "greece",
+            "value": "greece"
+          },
+          {
+            "label": "greenland",
+            "value": "greenland"
+          },
+          {
+            "label": "grenada",
+            "value": "grenada"
+          },
+          {
+            "label": "guam",
+            "value": "guam"
+          },
+          {
+            "label": "guatemala",
+            "value": "guatemala"
+          },
+          {
+            "label": "guinea",
+            "value": "guinea"
+          },
+          {
+            "label": "guinea_bissau",
+            "value": "guinea_bissau"
+          },
+          {
+            "label": "guyana",
+            "value": "guyana"
+          },
+          {
+            "label": "haiti",
+            "value": "haiti"
+          },
+          {
+            "label": "holy_see",
+            "value": "holy_see"
+          },
+          {
+            "label": "honduras",
+            "value": "honduras"
+          },
+          {
+            "label": "hong_kong_special_administrative_region",
+            "value": "hong_kong_special_administrative_region"
+          },
+          {
+            "label": "hungary",
+            "value": "hungary"
+          },
+          {
+            "label": "iceland",
+            "value": "iceland"
+          },
+          {
+            "label": "india",
+            "value": "india"
+          },
+          {
+            "label": "indonesia",
+            "value": "indonesia"
+          },
+          {
+            "label": "iran",
+            "value": "iran"
+          },
+          {
+            "label": "iraq",
+            "value": "iraq"
+          },
+          {
+            "label": "ireland",
+            "value": "ireland"
+          },
+          {
+            "label": "israel",
+            "value": "israel"
+          },
+          {
+            "label": "italy",
+            "value": "italy"
+          },
+          {
+            "label": "jamaica",
+            "value": "jamaica"
+          },
+          {
+            "label": "japan",
+            "value": "japan"
+          },
+          {
+            "label": "jordan",
+            "value": "jordan"
+          },
+          {
+            "label": "kazakhstan",
+            "value": "kazakhstan"
+          },
+          {
+            "label": "kenya",
+            "value": "kenya"
+          },
+          {
+            "label": "kiribati",
+            "value": "kiribati"
+          },
+          {
+            "label": "korea",
+            "value": "korea"
+          },
+          {
+            "label": "kosovo",
+            "value": "kosovo"
+          },
+          {
+            "label": "kuwait",
+            "value": "kuwait"
+          },
+          {
+            "label": "kyrgyz_republic",
+            "value": "kyrgyz_republic"
+          },
+          {
+            "label": "lao_people's_democratic_republic",
+            "value": "lao_people's_democratic_republic"
+          },
+          {
+            "label": "latvia",
+            "value": "latvia"
+          },
+          {
+            "label": "lebanon",
+            "value": "lebanon"
+          },
+          {
+            "label": "lesotho",
+            "value": "lesotho"
+          },
+          {
+            "label": "liberia",
+            "value": "liberia"
+          },
+          {
+            "label": "libya",
+            "value": "libya"
+          },
+          {
+            "label": "lithuania",
+            "value": "lithuania"
+          },
+          {
+            "label": "luxembourg",
+            "value": "luxembourg"
+          },
+          {
+            "label": "macao_special_administrative_region",
+            "value": "macao_special_administrative_region"
+          },
+          {
+            "label": "madagascar",
+            "value": "madagascar"
+          },
+          {
+            "label": "malawi",
+            "value": "malawi"
+          },
+          {
+            "label": "malaysia",
+            "value": "malaysia"
+          },
+          {
+            "label": "maldives",
+            "value": "maldives"
+          },
+          {
+            "label": "mali",
+            "value": "mali"
+          },
+          {
+            "label": "malta",
+            "value": "malta"
+          },
+          {
+            "label": "marshall_islands",
+            "value": "marshall_islands"
+          },
+          {
+            "label": "mauritania",
+            "value": "mauritania"
+          },
+          {
+            "label": "mauritius",
+            "value": "mauritius"
+          },
+          {
+            "label": "mexico",
+            "value": "mexico"
+          },
+          {
+            "label": "micronesia",
+            "value": "micronesia"
+          },
+          {
+            "label": "moldova",
+            "value": "moldova"
+          },
+          {
+            "label": "mongolia",
+            "value": "mongolia"
+          },
+          {
+            "label": "montenegro",
+            "value": "montenegro"
+          },
+          {
+            "label": "montserrat",
+            "value": "montserrat"
+          },
+          {
+            "label": "morocco",
+            "value": "morocco"
+          },
+          {
+            "label": "mozambique",
+            "value": "mozambique"
+          },
+          {
+            "label": "myanmar",
+            "value": "myanmar"
+          },
+          {
+            "label": "namibia",
+            "value": "namibia"
+          },
+          {
+            "label": "nauru",
+            "value": "nauru"
+          },
+          {
+            "label": "nepal",
+            "value": "nepal"
+          },
+          {
+            "label": "netherlands_antilles",
+            "value": "netherlands_antilles"
+          },
+          {
+            "label": "netherlands",
+            "value": "netherlands"
+          },
+          {
+            "label": "new_caledonia",
+            "value": "new_caledonia"
+          },
+          {
+            "label": "new_zealand",
+            "value": "new_zealand"
+          },
+          {
+            "label": "nicaragua",
+            "value": "nicaragua"
+          },
+          {
+            "label": "niger",
+            "value": "niger"
+          },
+          {
+            "label": "nigeria",
+            "value": "nigeria"
+          },
+          {
+            "label": "north_macedonia",
+            "value": "north_macedonia"
+          },
+          {
+            "label": "norway",
+            "value": "norway"
+          },
+          {
+            "label": "oman",
+            "value": "oman"
+          },
+          {
+            "label": "pakistan",
+            "value": "pakistan"
+          },
+          {
+            "label": "palau",
+            "value": "palau"
+          },
+          {
+            "label": "panama",
+            "value": "panama"
+          },
+          {
+            "label": "papua_new_guinea",
+            "value": "papua_new_guinea"
+          },
+          {
+            "label": "paraguay",
+            "value": "paraguay"
+          },
+          {
+            "label": "peru",
+            "value": "peru"
+          },
+          {
+            "label": "philippines",
+            "value": "philippines"
+          },
+          {
+            "label": "poland",
+            "value": "poland"
+          },
+          {
+            "label": "portugal",
+            "value": "portugal"
+          },
+          {
+            "label": "qatar",
+            "value": "qatar"
+          },
+          {
+            "label": "romania",
+            "value": "romania"
+          },
+          {
+            "label": "russian_federation",
+            "value": "russian_federation"
+          },
+          {
+            "label": "rwanda",
+            "value": "rwanda"
+          },
+          {
+            "label": "samoa",
+            "value": "samoa"
+          },
+          {
+            "label": "san_marino",
+            "value": "san_marino"
+          },
+          {
+            "label": "saudi_arabia",
+            "value": "saudi_arabia"
+          },
+          {
+            "label": "senegal",
+            "value": "senegal"
+          },
+          {
+            "label": "serbia_and_montenegro",
+            "value": "serbia_and_montenegro"
+          },
+          {
+            "label": "serbia",
+            "value": "serbia"
+          },
+          {
+            "label": "seychelles",
+            "value": "seychelles"
+          },
+          {
+            "label": "sierra_leone",
+            "value": "sierra_leone"
+          },
+          {
+            "label": "singapore",
+            "value": "singapore"
+          },
+          {
+            "label": "sint_maarten",
+            "value": "sint_maarten"
+          },
+          {
+            "label": "slovak_republic",
+            "value": "slovak_republic"
+          },
+          {
+            "label": "slovenia",
+            "value": "slovenia"
+          },
+          {
+            "label": "solomon_islands",
+            "value": "solomon_islands"
+          },
+          {
+            "label": "somalia",
+            "value": "somalia"
+          },
+          {
+            "label": "south_africa",
+            "value": "south_africa"
+          },
+          {
+            "label": "south_sudan",
+            "value": "south_sudan"
+          },
+          {
+            "label": "spain",
+            "value": "spain"
+          },
+          {
+            "label": "sri_lanka",
+            "value": "sri_lanka"
+          },
+          {
+            "label": "st._kitts_and_nevis",
+            "value": "st._kitts_and_nevis"
+          },
+          {
+            "label": "st._lucia",
+            "value": "st._lucia"
+          },
+          {
+            "label": "st._vincent_and_the_grenadines",
+            "value": "st._vincent_and_the_grenadines"
+          },
+          {
+            "label": "sudan",
+            "value": "sudan"
+          },
+          {
+            "label": "suriname",
+            "value": "suriname"
+          },
+          {
+            "label": "sweden",
+            "value": "sweden"
+          },
+          {
+            "label": "switzerland",
+            "value": "switzerland"
+          },
+          {
+            "label": "syrian_arab_republic",
+            "value": "syrian_arab_republic"
+          },
+          {
+            "label": "s\u00e3o_tom\u00e9_and_pr\u00edncipe",
+            "value": "s\u00e3o_tom\u00e9_and_pr\u00edncipe"
+          },
+          {
+            "label": "tajikistan",
+            "value": "tajikistan"
+          },
+          {
+            "label": "tanzania",
+            "value": "tanzania"
+          },
+          {
+            "label": "thailand",
+            "value": "thailand"
+          },
+          {
+            "label": "timor_leste",
+            "value": "timor_leste"
+          },
+          {
+            "label": "togo",
+            "value": "togo"
+          },
+          {
+            "label": "tonga",
+            "value": "tonga"
+          },
+          {
+            "label": "trinidad_and_tobago",
+            "value": "trinidad_and_tobago"
+          },
+          {
+            "label": "tunisia",
+            "value": "tunisia"
+          },
+          {
+            "label": "turkmenistan",
+            "value": "turkmenistan"
+          },
+          {
+            "label": "tuvalu",
+            "value": "tuvalu"
+          },
+          {
+            "label": "t\u00fcrkiye",
+            "value": "t\u00fcrkiye"
+          },
+          {
+            "label": "uganda",
+            "value": "uganda"
+          },
+          {
+            "label": "ukraine",
+            "value": "ukraine"
+          },
+          {
+            "label": "union_of_soviet_socialist_republics",
+            "value": "union_of_soviet_socialist_republics"
+          },
+          {
+            "label": "united_arab_emirates",
+            "value": "united_arab_emirates"
+          },
+          {
+            "label": "united_kingdom",
+            "value": "united_kingdom"
+          },
+          {
+            "label": "united_states",
+            "value": "united_states"
+          },
+          {
+            "label": "uruguay",
+            "value": "uruguay"
+          },
+          {
+            "label": "uzbekistan",
+            "value": "uzbekistan"
+          },
+          {
+            "label": "vanuatu",
+            "value": "vanuatu"
+          },
+          {
+            "label": "venezuela",
+            "value": "venezuela"
+          },
+          {
+            "label": "vietnam",
+            "value": "vietnam"
+          },
+          {
+            "label": "west_bank_and_gaza",
+            "value": "west_bank_and_gaza"
+          },
+          {
+            "label": "yemen_arab_republic",
+            "value": "yemen_arab_republic"
+          },
+          {
+            "label": "yemen",
+            "value": "yemen"
+          },
+          {
+            "label": "yugoslavia",
+            "value": "yugoslavia"
+          },
+          {
+            "label": "zambia",
+            "value": "zambia"
+          },
+          {
+            "label": "zimbabwe",
+            "value": "zimbabwe"
+          },
+          {
+            "label": "advanced_economies",
+            "value": "advanced_economies"
+          },
+          {
+            "label": "africa",
+            "value": "africa"
+          },
+          {
+            "label": "cis",
+            "value": "cis"
+          },
+          {
+            "label": "emdes_by_source_of_export_earnings:_fuel",
+            "value": "emdes_by_source_of_export_earnings:_fuel"
+          },
+          {
+            "label": "emdes_by_source_of_export_earnings:_nonfuel",
+            "value": "emdes_by_source_of_export_earnings:_nonfuel"
+          },
+          {
+            "label": "emerging_market_and_developing_economies",
+            "value": "emerging_market_and_developing_economies"
+          },
+          {
+            "label": "emerging_and_developing_asia",
+            "value": "emerging_and_developing_asia"
+          },
+          {
+            "label": "emerging_and_developing_europe",
+            "value": "emerging_and_developing_europe"
+          },
+          {
+            "label": "euro_area",
+            "value": "euro_area"
+          },
+          {
+            "label": "europe",
+            "value": "europe"
+          },
+          {
+            "label": "european_union",
+            "value": "european_union"
+          },
+          {
+            "label": "latin_america_and_the_caribbean",
+            "value": "latin_america_and_the_caribbean"
+          },
+          {
+            "label": "middle_east",
+            "value": "middle_east"
+          },
+          {
+            "label": "middle_east_and_central_asia",
+            "value": "middle_east_and_central_asia"
+          },
+          {
+            "label": "sub_saharan_africa",
+            "value": "sub_saharan_africa"
+          },
+          {
+            "label": "world",
+            "value": "world"
+          },
+          {
+            "label": "belgium_luxembourg",
+            "value": "belgium_luxembourg"
+          },
+          {
+            "label": "other_countries_n.i.e.",
+            "value": "other_countries_n.i.e."
+          },
+          {
+            "label": "south_african_common_customs_area",
+            "value": "south_african_common_customs_area"
+          }
+        ],
+        "paramName": "counterpart",
+        "style": {
+          "popupWidth": 600
+        }
+      },
+      {
+        "label": "Direction",
+        "description": "Trade direction. Use 'all' to get all data for this dimension.",
+        "optional": true,
+        "type": "text",
+        "value": "balance",
+        "show": true,
+        "options": [
+          {
+            "label": "exports",
+            "value": "exports"
+          },
+          {
+            "label": "imports",
+            "value": "imports"
+          },
+          {
+            "label": "balance",
+            "value": "balance"
+          },
+          {
+            "label": "all",
+            "value": "all"
+          }
+        ],
+        "paramName": "direction"
+      },
+      {
+        "label": "Start Date",
+        "description": "Start date of the data, in YYYY-MM-DD format.",
+        "optional": true,
+        "type": "date",
+        "value": null,
+        "show": true,
+        "paramName": "start_date"
+      },
+      {
+        "label": "End Date",
+        "description": "End date of the data, in YYYY-MM-DD format.",
+        "optional": true,
+        "type": "date",
+        "value": null,
+        "show": true,
+        "paramName": "end_date"
+      },
+      {
+        "label": "Frequency",
+        "description": "The frequency of the data.",
+        "optional": true,
+        "type": "text",
+        "value": "month",
+        "show": true,
+        "options": [
+          {
+            "label": "month",
+            "value": "month"
+          },
+          {
+            "label": "quarter",
+            "value": "quarter"
+          },
+          {
+            "label": "annual",
+            "value": "annual"
+          }
+        ],
+        "paramName": "frequency"
+      },
+      {
+        "label": "Limit",
+        "description": "Limit the number of results returned, the most recent data points first.",
+        "optional": true,
+        "type": "number",
+        "value": null,
+        "show": true,
+        "paramName": "limit"
+      },
+      {
+        "paramName": "provider",
+        "value": "imf",
+        "show": false
+      }
+    ],
+    "endpoint": "/api/v1/economy/direction_of_trade",
+    "runButton": false,
+    "gridData": {
+      "w": 40,
+      "h": 15
+    },
+    "data": {
+      "dataKey": "results",
+      "table": {
+        "showAll": true,
+        "columnsDefs": [
+          {
+            "field": "date",
+            "pinned": "left",
+            "formatterFn": null,
+            "headerName": "Date",
+            "headerTooltip": "The date of the data.",
+            "cellDataType": "number"
+          },
+          {
+            "field": "symbol",
+            "pinned": "left",
+            "formatterFn": "none",
+            "headerName": "Symbol",
+            "headerTooltip": "Symbol representing the entity requested in the data. Concatenated series identifier.",
+            "cellDataType": "text",
+            "renderFn": null
+          },
+          {
+            "field": "country",
+            "formatterFn": null,
+            "headerName": "Country",
+            "headerTooltip": "The country or region to the trade.",
+            "cellDataType": "text"
+          },
+          {
+            "field": "counterpart",
+            "formatterFn": null,
+            "headerName": "Counterpart",
+            "headerTooltip": "Counterpart country or region to the trade.",
+            "cellDataType": "text"
+          },
+          {
+            "field": "title",
+            "formatterFn": null,
+            "headerName": "Title",
+            "headerTooltip": "Title corresponding to the symbol.",
+            "cellDataType": "text"
+          },
+          {
+            "field": "value",
+            "formatterFn": null,
+            "headerName": "Value",
+            "headerTooltip": "Trade value.",
+            "cellDataType": "number"
+          },
+          {
+            "field": "scale",
+            "formatterFn": null,
+            "headerName": "Scale",
+            "headerTooltip": "Scale of the value.",
+            "cellDataType": "text"
+          },
+          {
+            "field": "unit",
+            "formatterFn": null,
+            "headerName": "Unit",
+            "headerTooltip": "Unit of the value.",
+            "cellDataType": "text"
+          },
+          {
+            "field": "country_code",
+            "formatterFn": null,
+            "headerName": "Country Code",
+            "headerTooltip": "IMF country code.",
+            "cellDataType": "text"
+          },
+          {
+            "field": "counterpart_code",
+            "formatterFn": null,
+            "headerName": "Counterpart Code",
+            "headerTooltip": "IMF counterpart country code.",
+            "cellDataType": "text"
+          },
+          {
+            "field": "unit_multiplier",
+            "formatterFn": null,
+            "headerName": "Unit Multiplier",
+            "headerTooltip": "Unit multiplier of the value.",
+            "cellDataType": "number"
+          }
+        ],
+        "enableAdvanced": true
+      }
+    },
+    "source": [
+      "IMF"
+    ],
+    "subCategory": "Direction Of Trade"
+  },
+  "direction_of_trade_forecast": {
+    "name": "Direction of Trade Forecast (TimeGPT)",
+    "description": "Nixtla TimeGPT forecast of IMF Direction of Trade data, with 80% confidence band.",
+    "category": "Economy",
+    "subCategory": "Direction Of Trade",
+    "type": "chart",
+    "endpoint": "/imf/direction_of_trade_forecast",
+    "gridData": {
+      "w": 40,
+      "h": 15
+    },
+    "source": [
+      "IMF",
+      "Nixtla"
+    ],
+    "params": [
+      {
+        "paramName": "country",
+        "label": "Country",
+        "type": "text",
+        "value": "united_states",
+        "description": "The country to get data for.",
+        "show": true,
+        "options": [
+          {
+            "label": "afghanistan",
+            "value": "afghanistan"
+          },
+          {
+            "label": "albania",
+            "value": "albania"
+          },
+          {
+            "label": "algeria",
+            "value": "algeria"
+          },
+          {
+            "label": "american_samoa",
+            "value": "american_samoa"
+          },
+          {
+            "label": "angola",
+            "value": "angola"
+          },
+          {
+            "label": "anguilla",
+            "value": "anguilla"
+          },
+          {
+            "label": "antigua_and_barbuda",
+            "value": "antigua_and_barbuda"
+          },
+          {
+            "label": "argentina",
+            "value": "argentina"
+          },
+          {
+            "label": "armenia",
+            "value": "armenia"
+          },
+          {
+            "label": "aruba",
+            "value": "aruba"
+          },
+          {
+            "label": "australia",
+            "value": "australia"
+          },
+          {
+            "label": "austria",
+            "value": "austria"
+          },
+          {
+            "label": "azerbaijan",
+            "value": "azerbaijan"
+          },
+          {
+            "label": "bahamas",
+            "value": "bahamas"
+          },
+          {
+            "label": "bahrain",
+            "value": "bahrain"
+          },
+          {
+            "label": "bangladesh",
+            "value": "bangladesh"
+          },
+          {
+            "label": "barbados",
+            "value": "barbados"
+          },
+          {
+            "label": "belarus",
+            "value": "belarus"
+          },
+          {
+            "label": "belgium",
+            "value": "belgium"
+          },
+          {
+            "label": "belize",
+            "value": "belize"
+          },
+          {
+            "label": "benin",
+            "value": "benin"
+          },
+          {
+            "label": "bermuda",
+            "value": "bermuda"
+          },
+          {
+            "label": "bhutan",
+            "value": "bhutan"
+          },
+          {
+            "label": "bolivia",
+            "value": "bolivia"
+          },
+          {
+            "label": "bosnia_and_herzegovina",
+            "value": "bosnia_and_herzegovina"
+          },
+          {
+            "label": "botswana",
+            "value": "botswana"
+          },
+          {
+            "label": "brazil",
+            "value": "brazil"
+          },
+          {
+            "label": "brunei_darussalam",
+            "value": "brunei_darussalam"
+          },
+          {
+            "label": "bulgaria",
+            "value": "bulgaria"
+          },
+          {
+            "label": "burkina_faso",
+            "value": "burkina_faso"
+          },
+          {
+            "label": "burundi",
+            "value": "burundi"
+          },
+          {
+            "label": "cabo_verde",
+            "value": "cabo_verde"
+          },
+          {
+            "label": "cambodia",
+            "value": "cambodia"
+          },
+          {
+            "label": "cameroon",
+            "value": "cameroon"
+          },
+          {
+            "label": "canada",
+            "value": "canada"
+          },
+          {
+            "label": "central_african_republic",
+            "value": "central_african_republic"
+          },
+          {
+            "label": "chad",
+            "value": "chad"
+          },
+          {
+            "label": "chile",
+            "value": "chile"
+          },
+          {
+            "label": "china",
+            "value": "china"
+          },
+          {
+            "label": "colombia",
+            "value": "colombia"
+          },
+          {
+            "label": "comoros",
+            "value": "comoros"
+          },
+          {
+            "label": "congo",
+            "value": "congo"
+          },
+          {
+            "label": "costa_rica",
+            "value": "costa_rica"
+          },
+          {
+            "label": "croatia",
+            "value": "croatia"
+          },
+          {
+            "label": "cuba",
+            "value": "cuba"
+          },
+          {
+            "label": "cura\u00e7ao",
+            "value": "cura\u00e7ao"
+          },
+          {
+            "label": "cyprus",
+            "value": "cyprus"
+          },
+          {
+            "label": "czech_republic",
+            "value": "czech_republic"
+          },
+          {
+            "label": "czechoslovakia",
+            "value": "czechoslovakia"
+          },
+          {
+            "label": "c\u00f4te_d'ivoire",
+            "value": "c\u00f4te_d'ivoire"
+          },
+          {
+            "label": "denmark",
+            "value": "denmark"
+          },
+          {
+            "label": "djibouti",
+            "value": "djibouti"
+          },
+          {
+            "label": "dominica",
+            "value": "dominica"
+          },
+          {
+            "label": "dominican_republic",
+            "value": "dominican_republic"
+          },
+          {
+            "label": "ecuador",
+            "value": "ecuador"
+          },
+          {
+            "label": "egypt",
+            "value": "egypt"
+          },
+          {
+            "label": "el_salvador",
+            "value": "el_salvador"
+          },
+          {
+            "label": "equatorial_guinea",
+            "value": "equatorial_guinea"
+          },
+          {
+            "label": "eritrea",
+            "value": "eritrea"
+          },
+          {
+            "label": "estonia",
+            "value": "estonia"
+          },
+          {
+            "label": "eswatini",
+            "value": "eswatini"
+          },
+          {
+            "label": "ethiopia",
+            "value": "ethiopia"
+          },
+          {
+            "label": "falkland_islands",
+            "value": "falkland_islands"
+          },
+          {
+            "label": "faroe_islands",
+            "value": "faroe_islands"
+          },
+          {
+            "label": "fiji",
+            "value": "fiji"
+          },
+          {
+            "label": "finland",
+            "value": "finland"
+          },
+          {
+            "label": "france",
+            "value": "france"
+          },
+          {
+            "label": "french_polynesia",
+            "value": "french_polynesia"
+          },
+          {
+            "label": "gabon",
+            "value": "gabon"
+          },
+          {
+            "label": "gambia",
+            "value": "gambia"
+          },
+          {
+            "label": "georgia",
+            "value": "georgia"
+          },
+          {
+            "label": "german_democratic_republic",
+            "value": "german_democratic_republic"
+          },
+          {
+            "label": "germany",
+            "value": "germany"
+          },
+          {
+            "label": "ghana",
+            "value": "ghana"
+          },
+          {
+            "label": "gibraltar",
+            "value": "gibraltar"
+          },
+          {
+            "label": "greece",
+            "value": "greece"
+          },
+          {
+            "label": "greenland",
+            "value": "greenland"
+          },
+          {
+            "label": "grenada",
+            "value": "grenada"
+          },
+          {
+            "label": "guam",
+            "value": "guam"
+          },
+          {
+            "label": "guatemala",
+            "value": "guatemala"
+          },
+          {
+            "label": "guinea",
+            "value": "guinea"
+          },
+          {
+            "label": "guinea_bissau",
+            "value": "guinea_bissau"
+          },
+          {
+            "label": "guyana",
+            "value": "guyana"
+          },
+          {
+            "label": "haiti",
+            "value": "haiti"
+          },
+          {
+            "label": "holy_see",
+            "value": "holy_see"
+          },
+          {
+            "label": "honduras",
+            "value": "honduras"
+          },
+          {
+            "label": "hong_kong_special_administrative_region",
+            "value": "hong_kong_special_administrative_region"
+          },
+          {
+            "label": "hungary",
+            "value": "hungary"
+          },
+          {
+            "label": "iceland",
+            "value": "iceland"
+          },
+          {
+            "label": "india",
+            "value": "india"
+          },
+          {
+            "label": "indonesia",
+            "value": "indonesia"
+          },
+          {
+            "label": "iran",
+            "value": "iran"
+          },
+          {
+            "label": "iraq",
+            "value": "iraq"
+          },
+          {
+            "label": "ireland",
+            "value": "ireland"
+          },
+          {
+            "label": "israel",
+            "value": "israel"
+          },
+          {
+            "label": "italy",
+            "value": "italy"
+          },
+          {
+            "label": "jamaica",
+            "value": "jamaica"
+          },
+          {
+            "label": "japan",
+            "value": "japan"
+          },
+          {
+            "label": "jordan",
+            "value": "jordan"
+          },
+          {
+            "label": "kazakhstan",
+            "value": "kazakhstan"
+          },
+          {
+            "label": "kenya",
+            "value": "kenya"
+          },
+          {
+            "label": "kiribati",
+            "value": "kiribati"
+          },
+          {
+            "label": "korea",
+            "value": "korea"
+          },
+          {
+            "label": "kosovo",
+            "value": "kosovo"
+          },
+          {
+            "label": "kuwait",
+            "value": "kuwait"
+          },
+          {
+            "label": "kyrgyz_republic",
+            "value": "kyrgyz_republic"
+          },
+          {
+            "label": "lao_people's_democratic_republic",
+            "value": "lao_people's_democratic_republic"
+          },
+          {
+            "label": "latvia",
+            "value": "latvia"
+          },
+          {
+            "label": "lebanon",
+            "value": "lebanon"
+          },
+          {
+            "label": "lesotho",
+            "value": "lesotho"
+          },
+          {
+            "label": "liberia",
+            "value": "liberia"
+          },
+          {
+            "label": "libya",
+            "value": "libya"
+          },
+          {
+            "label": "lithuania",
+            "value": "lithuania"
+          },
+          {
+            "label": "luxembourg",
+            "value": "luxembourg"
+          },
+          {
+            "label": "macao_special_administrative_region",
+            "value": "macao_special_administrative_region"
+          },
+          {
+            "label": "madagascar",
+            "value": "madagascar"
+          },
+          {
+            "label": "malawi",
+            "value": "malawi"
+          },
+          {
+            "label": "malaysia",
+            "value": "malaysia"
+          },
+          {
+            "label": "maldives",
+            "value": "maldives"
+          },
+          {
+            "label": "mali",
+            "value": "mali"
+          },
+          {
+            "label": "malta",
+            "value": "malta"
+          },
+          {
+            "label": "marshall_islands",
+            "value": "marshall_islands"
+          },
+          {
+            "label": "mauritania",
+            "value": "mauritania"
+          },
+          {
+            "label": "mauritius",
+            "value": "mauritius"
+          },
+          {
+            "label": "mexico",
+            "value": "mexico"
+          },
+          {
+            "label": "micronesia",
+            "value": "micronesia"
+          },
+          {
+            "label": "moldova",
+            "value": "moldova"
+          },
+          {
+            "label": "mongolia",
+            "value": "mongolia"
+          },
+          {
+            "label": "montenegro",
+            "value": "montenegro"
+          },
+          {
+            "label": "montserrat",
+            "value": "montserrat"
+          },
+          {
+            "label": "morocco",
+            "value": "morocco"
+          },
+          {
+            "label": "mozambique",
+            "value": "mozambique"
+          },
+          {
+            "label": "myanmar",
+            "value": "myanmar"
+          },
+          {
+            "label": "namibia",
+            "value": "namibia"
+          },
+          {
+            "label": "nauru",
+            "value": "nauru"
+          },
+          {
+            "label": "nepal",
+            "value": "nepal"
+          },
+          {
+            "label": "netherlands_antilles",
+            "value": "netherlands_antilles"
+          },
+          {
+            "label": "netherlands",
+            "value": "netherlands"
+          },
+          {
+            "label": "new_caledonia",
+            "value": "new_caledonia"
+          },
+          {
+            "label": "new_zealand",
+            "value": "new_zealand"
+          },
+          {
+            "label": "nicaragua",
+            "value": "nicaragua"
+          },
+          {
+            "label": "niger",
+            "value": "niger"
+          },
+          {
+            "label": "nigeria",
+            "value": "nigeria"
+          },
+          {
+            "label": "north_macedonia",
+            "value": "north_macedonia"
+          },
+          {
+            "label": "norway",
+            "value": "norway"
+          },
+          {
+            "label": "oman",
+            "value": "oman"
+          },
+          {
+            "label": "pakistan",
+            "value": "pakistan"
+          },
+          {
+            "label": "palau",
+            "value": "palau"
+          },
+          {
+            "label": "panama",
+            "value": "panama"
+          },
+          {
+            "label": "papua_new_guinea",
+            "value": "papua_new_guinea"
+          },
+          {
+            "label": "paraguay",
+            "value": "paraguay"
+          },
+          {
+            "label": "peru",
+            "value": "peru"
+          },
+          {
+            "label": "philippines",
+            "value": "philippines"
+          },
+          {
+            "label": "poland",
+            "value": "poland"
+          },
+          {
+            "label": "portugal",
+            "value": "portugal"
+          },
+          {
+            "label": "qatar",
+            "value": "qatar"
+          },
+          {
+            "label": "romania",
+            "value": "romania"
+          },
+          {
+            "label": "russian_federation",
+            "value": "russian_federation"
+          },
+          {
+            "label": "rwanda",
+            "value": "rwanda"
+          },
+          {
+            "label": "samoa",
+            "value": "samoa"
+          },
+          {
+            "label": "san_marino",
+            "value": "san_marino"
+          },
+          {
+            "label": "saudi_arabia",
+            "value": "saudi_arabia"
+          },
+          {
+            "label": "senegal",
+            "value": "senegal"
+          },
+          {
+            "label": "serbia_and_montenegro",
+            "value": "serbia_and_montenegro"
+          },
+          {
+            "label": "serbia",
+            "value": "serbia"
+          },
+          {
+            "label": "seychelles",
+            "value": "seychelles"
+          },
+          {
+            "label": "sierra_leone",
+            "value": "sierra_leone"
+          },
+          {
+            "label": "singapore",
+            "value": "singapore"
+          },
+          {
+            "label": "sint_maarten",
+            "value": "sint_maarten"
+          },
+          {
+            "label": "slovak_republic",
+            "value": "slovak_republic"
+          },
+          {
+            "label": "slovenia",
+            "value": "slovenia"
+          },
+          {
+            "label": "solomon_islands",
+            "value": "solomon_islands"
+          },
+          {
+            "label": "somalia",
+            "value": "somalia"
+          },
+          {
+            "label": "south_africa",
+            "value": "south_africa"
+          },
+          {
+            "label": "south_sudan",
+            "value": "south_sudan"
+          },
+          {
+            "label": "spain",
+            "value": "spain"
+          },
+          {
+            "label": "sri_lanka",
+            "value": "sri_lanka"
+          },
+          {
+            "label": "st._kitts_and_nevis",
+            "value": "st._kitts_and_nevis"
+          },
+          {
+            "label": "st._lucia",
+            "value": "st._lucia"
+          },
+          {
+            "label": "st._vincent_and_the_grenadines",
+            "value": "st._vincent_and_the_grenadines"
+          },
+          {
+            "label": "sudan",
+            "value": "sudan"
+          },
+          {
+            "label": "suriname",
+            "value": "suriname"
+          },
+          {
+            "label": "sweden",
+            "value": "sweden"
+          },
+          {
+            "label": "switzerland",
+            "value": "switzerland"
+          },
+          {
+            "label": "syrian_arab_republic",
+            "value": "syrian_arab_republic"
+          },
+          {
+            "label": "s\u00e3o_tom\u00e9_and_pr\u00edncipe",
+            "value": "s\u00e3o_tom\u00e9_and_pr\u00edncipe"
+          },
+          {
+            "label": "tajikistan",
+            "value": "tajikistan"
+          },
+          {
+            "label": "tanzania",
+            "value": "tanzania"
+          },
+          {
+            "label": "thailand",
+            "value": "thailand"
+          },
+          {
+            "label": "timor_leste",
+            "value": "timor_leste"
+          },
+          {
+            "label": "togo",
+            "value": "togo"
+          },
+          {
+            "label": "tonga",
+            "value": "tonga"
+          },
+          {
+            "label": "trinidad_and_tobago",
+            "value": "trinidad_and_tobago"
+          },
+          {
+            "label": "tunisia",
+            "value": "tunisia"
+          },
+          {
+            "label": "turkmenistan",
+            "value": "turkmenistan"
+          },
+          {
+            "label": "tuvalu",
+            "value": "tuvalu"
+          },
+          {
+            "label": "t\u00fcrkiye",
+            "value": "t\u00fcrkiye"
+          },
+          {
+            "label": "uganda",
+            "value": "uganda"
+          },
+          {
+            "label": "ukraine",
+            "value": "ukraine"
+          },
+          {
+            "label": "union_of_soviet_socialist_republics",
+            "value": "union_of_soviet_socialist_republics"
+          },
+          {
+            "label": "united_arab_emirates",
+            "value": "united_arab_emirates"
+          },
+          {
+            "label": "united_kingdom",
+            "value": "united_kingdom"
+          },
+          {
+            "label": "united_states",
+            "value": "united_states"
+          },
+          {
+            "label": "uruguay",
+            "value": "uruguay"
+          },
+          {
+            "label": "uzbekistan",
+            "value": "uzbekistan"
+          },
+          {
+            "label": "vanuatu",
+            "value": "vanuatu"
+          },
+          {
+            "label": "venezuela",
+            "value": "venezuela"
+          },
+          {
+            "label": "vietnam",
+            "value": "vietnam"
+          },
+          {
+            "label": "west_bank_and_gaza",
+            "value": "west_bank_and_gaza"
+          },
+          {
+            "label": "yemen_arab_republic",
+            "value": "yemen_arab_republic"
+          },
+          {
+            "label": "yemen",
+            "value": "yemen"
+          },
+          {
+            "label": "yugoslavia",
+            "value": "yugoslavia"
+          },
+          {
+            "label": "zambia",
+            "value": "zambia"
+          },
+          {
+            "label": "zimbabwe",
+            "value": "zimbabwe"
+          },
+          {
+            "label": "advanced_economies",
+            "value": "advanced_economies"
+          },
+          {
+            "label": "africa",
+            "value": "africa"
+          },
+          {
+            "label": "cis",
+            "value": "cis"
+          },
+          {
+            "label": "emdes_by_source_of_export_earnings:_fuel",
+            "value": "emdes_by_source_of_export_earnings:_fuel"
+          },
+          {
+            "label": "emdes_by_source_of_export_earnings:_nonfuel",
+            "value": "emdes_by_source_of_export_earnings:_nonfuel"
+          },
+          {
+            "label": "emerging_market_and_developing_economies",
+            "value": "emerging_market_and_developing_economies"
+          },
+          {
+            "label": "emerging_and_developing_asia",
+            "value": "emerging_and_developing_asia"
+          },
+          {
+            "label": "emerging_and_developing_europe",
+            "value": "emerging_and_developing_europe"
+          },
+          {
+            "label": "euro_area",
+            "value": "euro_area"
+          },
+          {
+            "label": "europe",
+            "value": "europe"
+          },
+          {
+            "label": "european_union",
+            "value": "european_union"
+          },
+          {
+            "label": "latin_america_and_the_caribbean",
+            "value": "latin_america_and_the_caribbean"
+          },
+          {
+            "label": "middle_east",
+            "value": "middle_east"
+          },
+          {
+            "label": "middle_east_and_central_asia",
+            "value": "middle_east_and_central_asia"
+          },
+          {
+            "label": "sub_saharan_africa",
+            "value": "sub_saharan_africa"
+          },
+          {
+            "label": "world",
+            "value": "world"
+          },
+          {
+            "label": "belgium_luxembourg",
+            "value": "belgium_luxembourg"
+          },
+          {
+            "label": "other_countries_n.i.e.",
+            "value": "other_countries_n.i.e."
+          },
+          {
+            "label": "south_african_common_customs_area",
+            "value": "south_african_common_customs_area"
+          }
+        ],
+        "style": {
+          "popupWidth": 600
+        }
+      },
+      {
+        "paramName": "counterpart",
+        "label": "Counterpart",
+        "type": "text",
+        "value": "world",
+        "description": "Counterpart country to the trade.",
+        "show": true,
+        "options": [
+          {
+            "label": "afghanistan",
+            "value": "afghanistan"
+          },
+          {
+            "label": "albania",
+            "value": "albania"
+          },
+          {
+            "label": "algeria",
+            "value": "algeria"
+          },
+          {
+            "label": "american_samoa",
+            "value": "american_samoa"
+          },
+          {
+            "label": "angola",
+            "value": "angola"
+          },
+          {
+            "label": "anguilla",
+            "value": "anguilla"
+          },
+          {
+            "label": "antigua_and_barbuda",
+            "value": "antigua_and_barbuda"
+          },
+          {
+            "label": "argentina",
+            "value": "argentina"
+          },
+          {
+            "label": "armenia",
+            "value": "armenia"
+          },
+          {
+            "label": "aruba",
+            "value": "aruba"
+          },
+          {
+            "label": "australia",
+            "value": "australia"
+          },
+          {
+            "label": "austria",
+            "value": "austria"
+          },
+          {
+            "label": "azerbaijan",
+            "value": "azerbaijan"
+          },
+          {
+            "label": "bahamas",
+            "value": "bahamas"
+          },
+          {
+            "label": "bahrain",
+            "value": "bahrain"
+          },
+          {
+            "label": "bangladesh",
+            "value": "bangladesh"
+          },
+          {
+            "label": "barbados",
+            "value": "barbados"
+          },
+          {
+            "label": "belarus",
+            "value": "belarus"
+          },
+          {
+            "label": "belgium",
+            "value": "belgium"
+          },
+          {
+            "label": "belize",
+            "value": "belize"
+          },
+          {
+            "label": "benin",
+            "value": "benin"
+          },
+          {
+            "label": "bermuda",
+            "value": "bermuda"
+          },
+          {
+            "label": "bhutan",
+            "value": "bhutan"
+          },
+          {
+            "label": "bolivia",
+            "value": "bolivia"
+          },
+          {
+            "label": "bosnia_and_herzegovina",
+            "value": "bosnia_and_herzegovina"
+          },
+          {
+            "label": "botswana",
+            "value": "botswana"
+          },
+          {
+            "label": "brazil",
+            "value": "brazil"
+          },
+          {
+            "label": "brunei_darussalam",
+            "value": "brunei_darussalam"
+          },
+          {
+            "label": "bulgaria",
+            "value": "bulgaria"
+          },
+          {
+            "label": "burkina_faso",
+            "value": "burkina_faso"
+          },
+          {
+            "label": "burundi",
+            "value": "burundi"
+          },
+          {
+            "label": "cabo_verde",
+            "value": "cabo_verde"
+          },
+          {
+            "label": "cambodia",
+            "value": "cambodia"
+          },
+          {
+            "label": "cameroon",
+            "value": "cameroon"
+          },
+          {
+            "label": "canada",
+            "value": "canada"
+          },
+          {
+            "label": "central_african_republic",
+            "value": "central_african_republic"
+          },
+          {
+            "label": "chad",
+            "value": "chad"
+          },
+          {
+            "label": "chile",
+            "value": "chile"
+          },
+          {
+            "label": "china",
+            "value": "china"
+          },
+          {
+            "label": "colombia",
+            "value": "colombia"
+          },
+          {
+            "label": "comoros",
+            "value": "comoros"
+          },
+          {
+            "label": "congo",
+            "value": "congo"
+          },
+          {
+            "label": "costa_rica",
+            "value": "costa_rica"
+          },
+          {
+            "label": "croatia",
+            "value": "croatia"
+          },
+          {
+            "label": "cuba",
+            "value": "cuba"
+          },
+          {
+            "label": "cura\u00e7ao",
+            "value": "cura\u00e7ao"
+          },
+          {
+            "label": "cyprus",
+            "value": "cyprus"
+          },
+          {
+            "label": "czech_republic",
+            "value": "czech_republic"
+          },
+          {
+            "label": "czechoslovakia",
+            "value": "czechoslovakia"
+          },
+          {
+            "label": "c\u00f4te_d'ivoire",
+            "value": "c\u00f4te_d'ivoire"
+          },
+          {
+            "label": "denmark",
+            "value": "denmark"
+          },
+          {
+            "label": "djibouti",
+            "value": "djibouti"
+          },
+          {
+            "label": "dominica",
+            "value": "dominica"
+          },
+          {
+            "label": "dominican_republic",
+            "value": "dominican_republic"
+          },
+          {
+            "label": "ecuador",
+            "value": "ecuador"
+          },
+          {
+            "label": "egypt",
+            "value": "egypt"
+          },
+          {
+            "label": "el_salvador",
+            "value": "el_salvador"
+          },
+          {
+            "label": "equatorial_guinea",
+            "value": "equatorial_guinea"
+          },
+          {
+            "label": "eritrea",
+            "value": "eritrea"
+          },
+          {
+            "label": "estonia",
+            "value": "estonia"
+          },
+          {
+            "label": "eswatini",
+            "value": "eswatini"
+          },
+          {
+            "label": "ethiopia",
+            "value": "ethiopia"
+          },
+          {
+            "label": "falkland_islands",
+            "value": "falkland_islands"
+          },
+          {
+            "label": "faroe_islands",
+            "value": "faroe_islands"
+          },
+          {
+            "label": "fiji",
+            "value": "fiji"
+          },
+          {
+            "label": "finland",
+            "value": "finland"
+          },
+          {
+            "label": "france",
+            "value": "france"
+          },
+          {
+            "label": "french_polynesia",
+            "value": "french_polynesia"
+          },
+          {
+            "label": "gabon",
+            "value": "gabon"
+          },
+          {
+            "label": "gambia",
+            "value": "gambia"
+          },
+          {
+            "label": "georgia",
+            "value": "georgia"
+          },
+          {
+            "label": "german_democratic_republic",
+            "value": "german_democratic_republic"
+          },
+          {
+            "label": "germany",
+            "value": "germany"
+          },
+          {
+            "label": "ghana",
+            "value": "ghana"
+          },
+          {
+            "label": "gibraltar",
+            "value": "gibraltar"
+          },
+          {
+            "label": "greece",
+            "value": "greece"
+          },
+          {
+            "label": "greenland",
+            "value": "greenland"
+          },
+          {
+            "label": "grenada",
+            "value": "grenada"
+          },
+          {
+            "label": "guam",
+            "value": "guam"
+          },
+          {
+            "label": "guatemala",
+            "value": "guatemala"
+          },
+          {
+            "label": "guinea",
+            "value": "guinea"
+          },
+          {
+            "label": "guinea_bissau",
+            "value": "guinea_bissau"
+          },
+          {
+            "label": "guyana",
+            "value": "guyana"
+          },
+          {
+            "label": "haiti",
+            "value": "haiti"
+          },
+          {
+            "label": "holy_see",
+            "value": "holy_see"
+          },
+          {
+            "label": "honduras",
+            "value": "honduras"
+          },
+          {
+            "label": "hong_kong_special_administrative_region",
+            "value": "hong_kong_special_administrative_region"
+          },
+          {
+            "label": "hungary",
+            "value": "hungary"
+          },
+          {
+            "label": "iceland",
+            "value": "iceland"
+          },
+          {
+            "label": "india",
+            "value": "india"
+          },
+          {
+            "label": "indonesia",
+            "value": "indonesia"
+          },
+          {
+            "label": "iran",
+            "value": "iran"
+          },
+          {
+            "label": "iraq",
+            "value": "iraq"
+          },
+          {
+            "label": "ireland",
+            "value": "ireland"
+          },
+          {
+            "label": "israel",
+            "value": "israel"
+          },
+          {
+            "label": "italy",
+            "value": "italy"
+          },
+          {
+            "label": "jamaica",
+            "value": "jamaica"
+          },
+          {
+            "label": "japan",
+            "value": "japan"
+          },
+          {
+            "label": "jordan",
+            "value": "jordan"
+          },
+          {
+            "label": "kazakhstan",
+            "value": "kazakhstan"
+          },
+          {
+            "label": "kenya",
+            "value": "kenya"
+          },
+          {
+            "label": "kiribati",
+            "value": "kiribati"
+          },
+          {
+            "label": "korea",
+            "value": "korea"
+          },
+          {
+            "label": "kosovo",
+            "value": "kosovo"
+          },
+          {
+            "label": "kuwait",
+            "value": "kuwait"
+          },
+          {
+            "label": "kyrgyz_republic",
+            "value": "kyrgyz_republic"
+          },
+          {
+            "label": "lao_people's_democratic_republic",
+            "value": "lao_people's_democratic_republic"
+          },
+          {
+            "label": "latvia",
+            "value": "latvia"
+          },
+          {
+            "label": "lebanon",
+            "value": "lebanon"
+          },
+          {
+            "label": "lesotho",
+            "value": "lesotho"
+          },
+          {
+            "label": "liberia",
+            "value": "liberia"
+          },
+          {
+            "label": "libya",
+            "value": "libya"
+          },
+          {
+            "label": "lithuania",
+            "value": "lithuania"
+          },
+          {
+            "label": "luxembourg",
+            "value": "luxembourg"
+          },
+          {
+            "label": "macao_special_administrative_region",
+            "value": "macao_special_administrative_region"
+          },
+          {
+            "label": "madagascar",
+            "value": "madagascar"
+          },
+          {
+            "label": "malawi",
+            "value": "malawi"
+          },
+          {
+            "label": "malaysia",
+            "value": "malaysia"
+          },
+          {
+            "label": "maldives",
+            "value": "maldives"
+          },
+          {
+            "label": "mali",
+            "value": "mali"
+          },
+          {
+            "label": "malta",
+            "value": "malta"
+          },
+          {
+            "label": "marshall_islands",
+            "value": "marshall_islands"
+          },
+          {
+            "label": "mauritania",
+            "value": "mauritania"
+          },
+          {
+            "label": "mauritius",
+            "value": "mauritius"
+          },
+          {
+            "label": "mexico",
+            "value": "mexico"
+          },
+          {
+            "label": "micronesia",
+            "value": "micronesia"
+          },
+          {
+            "label": "moldova",
+            "value": "moldova"
+          },
+          {
+            "label": "mongolia",
+            "value": "mongolia"
+          },
+          {
+            "label": "montenegro",
+            "value": "montenegro"
+          },
+          {
+            "label": "montserrat",
+            "value": "montserrat"
+          },
+          {
+            "label": "morocco",
+            "value": "morocco"
+          },
+          {
+            "label": "mozambique",
+            "value": "mozambique"
+          },
+          {
+            "label": "myanmar",
+            "value": "myanmar"
+          },
+          {
+            "label": "namibia",
+            "value": "namibia"
+          },
+          {
+            "label": "nauru",
+            "value": "nauru"
+          },
+          {
+            "label": "nepal",
+            "value": "nepal"
+          },
+          {
+            "label": "netherlands_antilles",
+            "value": "netherlands_antilles"
+          },
+          {
+            "label": "netherlands",
+            "value": "netherlands"
+          },
+          {
+            "label": "new_caledonia",
+            "value": "new_caledonia"
+          },
+          {
+            "label": "new_zealand",
+            "value": "new_zealand"
+          },
+          {
+            "label": "nicaragua",
+            "value": "nicaragua"
+          },
+          {
+            "label": "niger",
+            "value": "niger"
+          },
+          {
+            "label": "nigeria",
+            "value": "nigeria"
+          },
+          {
+            "label": "north_macedonia",
+            "value": "north_macedonia"
+          },
+          {
+            "label": "norway",
+            "value": "norway"
+          },
+          {
+            "label": "oman",
+            "value": "oman"
+          },
+          {
+            "label": "pakistan",
+            "value": "pakistan"
+          },
+          {
+            "label": "palau",
+            "value": "palau"
+          },
+          {
+            "label": "panama",
+            "value": "panama"
+          },
+          {
+            "label": "papua_new_guinea",
+            "value": "papua_new_guinea"
+          },
+          {
+            "label": "paraguay",
+            "value": "paraguay"
+          },
+          {
+            "label": "peru",
+            "value": "peru"
+          },
+          {
+            "label": "philippines",
+            "value": "philippines"
+          },
+          {
+            "label": "poland",
+            "value": "poland"
+          },
+          {
+            "label": "portugal",
+            "value": "portugal"
+          },
+          {
+            "label": "qatar",
+            "value": "qatar"
+          },
+          {
+            "label": "romania",
+            "value": "romania"
+          },
+          {
+            "label": "russian_federation",
+            "value": "russian_federation"
+          },
+          {
+            "label": "rwanda",
+            "value": "rwanda"
+          },
+          {
+            "label": "samoa",
+            "value": "samoa"
+          },
+          {
+            "label": "san_marino",
+            "value": "san_marino"
+          },
+          {
+            "label": "saudi_arabia",
+            "value": "saudi_arabia"
+          },
+          {
+            "label": "senegal",
+            "value": "senegal"
+          },
+          {
+            "label": "serbia_and_montenegro",
+            "value": "serbia_and_montenegro"
+          },
+          {
+            "label": "serbia",
+            "value": "serbia"
+          },
+          {
+            "label": "seychelles",
+            "value": "seychelles"
+          },
+          {
+            "label": "sierra_leone",
+            "value": "sierra_leone"
+          },
+          {
+            "label": "singapore",
+            "value": "singapore"
+          },
+          {
+            "label": "sint_maarten",
+            "value": "sint_maarten"
+          },
+          {
+            "label": "slovak_republic",
+            "value": "slovak_republic"
+          },
+          {
+            "label": "slovenia",
+            "value": "slovenia"
+          },
+          {
+            "label": "solomon_islands",
+            "value": "solomon_islands"
+          },
+          {
+            "label": "somalia",
+            "value": "somalia"
+          },
+          {
+            "label": "south_africa",
+            "value": "south_africa"
+          },
+          {
+            "label": "south_sudan",
+            "value": "south_sudan"
+          },
+          {
+            "label": "spain",
+            "value": "spain"
+          },
+          {
+            "label": "sri_lanka",
+            "value": "sri_lanka"
+          },
+          {
+            "label": "st._kitts_and_nevis",
+            "value": "st._kitts_and_nevis"
+          },
+          {
+            "label": "st._lucia",
+            "value": "st._lucia"
+          },
+          {
+            "label": "st._vincent_and_the_grenadines",
+            "value": "st._vincent_and_the_grenadines"
+          },
+          {
+            "label": "sudan",
+            "value": "sudan"
+          },
+          {
+            "label": "suriname",
+            "value": "suriname"
+          },
+          {
+            "label": "sweden",
+            "value": "sweden"
+          },
+          {
+            "label": "switzerland",
+            "value": "switzerland"
+          },
+          {
+            "label": "syrian_arab_republic",
+            "value": "syrian_arab_republic"
+          },
+          {
+            "label": "s\u00e3o_tom\u00e9_and_pr\u00edncipe",
+            "value": "s\u00e3o_tom\u00e9_and_pr\u00edncipe"
+          },
+          {
+            "label": "tajikistan",
+            "value": "tajikistan"
+          },
+          {
+            "label": "tanzania",
+            "value": "tanzania"
+          },
+          {
+            "label": "thailand",
+            "value": "thailand"
+          },
+          {
+            "label": "timor_leste",
+            "value": "timor_leste"
+          },
+          {
+            "label": "togo",
+            "value": "togo"
+          },
+          {
+            "label": "tonga",
+            "value": "tonga"
+          },
+          {
+            "label": "trinidad_and_tobago",
+            "value": "trinidad_and_tobago"
+          },
+          {
+            "label": "tunisia",
+            "value": "tunisia"
+          },
+          {
+            "label": "turkmenistan",
+            "value": "turkmenistan"
+          },
+          {
+            "label": "tuvalu",
+            "value": "tuvalu"
+          },
+          {
+            "label": "t\u00fcrkiye",
+            "value": "t\u00fcrkiye"
+          },
+          {
+            "label": "uganda",
+            "value": "uganda"
+          },
+          {
+            "label": "ukraine",
+            "value": "ukraine"
+          },
+          {
+            "label": "union_of_soviet_socialist_republics",
+            "value": "union_of_soviet_socialist_republics"
+          },
+          {
+            "label": "united_arab_emirates",
+            "value": "united_arab_emirates"
+          },
+          {
+            "label": "united_kingdom",
+            "value": "united_kingdom"
+          },
+          {
+            "label": "united_states",
+            "value": "united_states"
+          },
+          {
+            "label": "uruguay",
+            "value": "uruguay"
+          },
+          {
+            "label": "uzbekistan",
+            "value": "uzbekistan"
+          },
+          {
+            "label": "vanuatu",
+            "value": "vanuatu"
+          },
+          {
+            "label": "venezuela",
+            "value": "venezuela"
+          },
+          {
+            "label": "vietnam",
+            "value": "vietnam"
+          },
+          {
+            "label": "west_bank_and_gaza",
+            "value": "west_bank_and_gaza"
+          },
+          {
+            "label": "yemen_arab_republic",
+            "value": "yemen_arab_republic"
+          },
+          {
+            "label": "yemen",
+            "value": "yemen"
+          },
+          {
+            "label": "yugoslavia",
+            "value": "yugoslavia"
+          },
+          {
+            "label": "zambia",
+            "value": "zambia"
+          },
+          {
+            "label": "zimbabwe",
+            "value": "zimbabwe"
+          },
+          {
+            "label": "advanced_economies",
+            "value": "advanced_economies"
+          },
+          {
+            "label": "africa",
+            "value": "africa"
+          },
+          {
+            "label": "cis",
+            "value": "cis"
+          },
+          {
+            "label": "emdes_by_source_of_export_earnings:_fuel",
+            "value": "emdes_by_source_of_export_earnings:_fuel"
+          },
+          {
+            "label": "emdes_by_source_of_export_earnings:_nonfuel",
+            "value": "emdes_by_source_of_export_earnings:_nonfuel"
+          },
+          {
+            "label": "emerging_market_and_developing_economies",
+            "value": "emerging_market_and_developing_economies"
+          },
+          {
+            "label": "emerging_and_developing_asia",
+            "value": "emerging_and_developing_asia"
+          },
+          {
+            "label": "emerging_and_developing_europe",
+            "value": "emerging_and_developing_europe"
+          },
+          {
+            "label": "euro_area",
+            "value": "euro_area"
+          },
+          {
+            "label": "europe",
+            "value": "europe"
+          },
+          {
+            "label": "european_union",
+            "value": "european_union"
+          },
+          {
+            "label": "latin_america_and_the_caribbean",
+            "value": "latin_america_and_the_caribbean"
+          },
+          {
+            "label": "middle_east",
+            "value": "middle_east"
+          },
+          {
+            "label": "middle_east_and_central_asia",
+            "value": "middle_east_and_central_asia"
+          },
+          {
+            "label": "sub_saharan_africa",
+            "value": "sub_saharan_africa"
+          },
+          {
+            "label": "world",
+            "value": "world"
+          },
+          {
+            "label": "belgium_luxembourg",
+            "value": "belgium_luxembourg"
+          },
+          {
+            "label": "other_countries_n.i.e.",
+            "value": "other_countries_n.i.e."
+          },
+          {
+            "label": "south_african_common_customs_area",
+            "value": "south_african_common_customs_area"
+          }
+        ],
+        "style": {
+          "popupWidth": 600
+        }
+      },
+      {
+        "paramName": "direction",
+        "label": "Direction",
+        "type": "text",
+        "value": "balance",
+        "description": "Trade direction.",
+        "show": true,
+        "options": [
+          {
+            "label": "exports",
+            "value": "exports"
+          },
+          {
+            "label": "imports",
+            "value": "imports"
+          },
+          {
+            "label": "balance",
+            "value": "balance"
+          }
+        ]
+      },
+      {
+        "paramName": "frequency",
+        "label": "Frequency",
+        "type": "text",
+        "value": "month",
+        "description": "The frequency of the data.",
+        "show": true,
+        "options": [
+          {
+            "label": "month",
+            "value": "month"
+          },
+          {
+            "label": "quarter",
+            "value": "quarter"
+          },
+          {
+            "label": "annual",
+            "value": "annual"
+          }
+        ]
+      },
+      {
+        "paramName": "start_date",
+        "label": "Start Date",
+        "type": "date",
+        "value": "2010-01-01",
+        "description": "History start date.",
+        "show": true
+      },
+      [
+        {
+          "paramName": "horizon",
+          "label": "Horizon",
+          "type": "number",
+          "value": 12,
+          "description": "Number of periods to forecast.",
+          "show": true
+        },
+        {
+          "paramName": "model",
+          "label": "Model",
+          "type": "text",
+          "value": "timegpt-2.1",
+          "description": "Nixtla TimeGPT-2 family model",
+          "show": true,
+          "options": [
+            {
+              "label": "timegpt-2.1",
+              "value": "timegpt-2.1"
+            },
+            {
+              "label": "timegpt-2-pro",
+              "value": "timegpt-2-pro"
+            },
+            {
+              "label": "timegpt-2-lab",
+              "value": "timegpt-2-lab"
+            },
+            {
+              "label": "timegpt-2-mini",
+              "value": "timegpt-2-mini"
+            }
+          ]
+        },
+        {
+          "paramName": "level",
+          "label": "Confidence Level",
+          "type": "number",
+          "value": 80,
+          "description": "Confidence level (%) for the prediction interval.",
+          "show": true
+        },
+        {
+          "paramName": "finetune_steps",
+          "label": "Finetune Steps",
+          "type": "number",
+          "value": 0,
+          "description": "Number of finetuning steps (0 = zero-shot).",
+          "show": true
+        },
+        {
+          "paramName": "finetune_depth",
+          "label": "Finetune Depth",
+          "type": "number",
+          "value": 1,
+          "description": "Depth of finetuning, 1 (light) to 5 (heavy).",
+          "show": true
+        },
+        {
+          "paramName": "finetune_loss",
+          "label": "Finetune Loss",
+          "type": "text",
+          "value": "default",
+          "description": "Loss function used for finetuning.",
+          "show": true,
+          "options": [
+            {
+              "label": "default",
+              "value": "default"
+            },
+            {
+              "label": "mae",
+              "value": "mae"
+            },
+            {
+              "label": "mse",
+              "value": "mse"
+            },
+            {
+              "label": "rmse",
+              "value": "rmse"
+            },
+            {
+              "label": "mape",
+              "value": "mape"
+            },
+            {
+              "label": "smape",
+              "value": "smape"
+            }
+          ]
+        },
+        {
+          "paramName": "multivariate",
+          "label": "Multivariate",
+          "type": "boolean",
+          "value": false,
+          "description": "Use cross-series information when forecasting multiple series.",
+          "show": true
+        }
+      ]
+    ],
+    "runButton": true
+  }
+}

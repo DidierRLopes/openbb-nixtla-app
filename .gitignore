@@ -1,0 +1,6 @@
+# secrets — NIXTLA_API_KEY lives here
+.env
+
+__pycache__/
+*.pyc
+.DS_Store
